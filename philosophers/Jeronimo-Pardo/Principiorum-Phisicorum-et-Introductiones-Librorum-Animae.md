@@ -1938,7 +1938,21 @@ Pro solutione videndum est qualis est iste actus qui vocatur actus recordandi. U
 
 Secundo dico quod iste actus recordandi videtur esse quaedam notitia iudicativa.
 
-Tertio dico quod actus recordandi habet obiectum. Et si quaeras de obiecto, dico quod praeteritum est suum obiectum, id est res praeterita. Et si quaeras quae res praeterita vel qualiter, respondetur quod actus recordandi habet duplex obiectum, scilicet mediatum et immediatum: obiectum immediatum est actus cognoscentis, sed mediatum est res praeterita quae fuit cognita. /87a/
+Tertio dico quod actus recordandi habet obiectum. Et si quaeras de obiecto, dico quod praeteritum est suum obiectum, id est res praeterita. Et si quaeras quae res praeterita vel qualiter, respondetur quod actus recordandi habet duplex obiectum, scilicet mediatum et immediatum: obiectum immediatum est actus cognoscentis, sed mediatum est res praeterita quae fuit cognita. /87a/ Ut recordor me vidisse Iohannem, id est me habuisse illum actum: ille actus est obiectum immediatum, et Iohannes est obiectum mediatum.
+
+Contra: recordor quod Petrus heri ambulabat; ergo obiectum immediatum non est actus, sed est Petrus.
+
+Pro solutione est notandum, ut dicit Occam in quarto, quod possum formare duo iudicia. Unum quod Petrus heri ambulabat, et istud non vocatur recordatio, ideo si dicam quod recordor quod Petrus heri ambulabat, est improprie dictum. Aliud iudicium habeo quo iudicabo me vidisse Petrum ambulasse, et istud vocatur recordatio.
+
+Circa hoc ponitur talis propositio: ad actum recordandi requiritur quod habuerimus speciem de illo de quo recordamur.
+
+Sed in ista materia adhuc sunt duo dubia. Primum dubium est: nam est regula alias dicta quod nullum iudicium de propositione contingenti potest haberi ex sola specie intelligibili nec ex sola notitia abstractiva, sed requiritur notitia intuitiva; ut ad hoc quod iudicem quod Sortes currit non sufficit notitia abstractiva cursus nec Sortis, sed requiritur notitia intuitiva amborum; sed iudicium quo iudico quod Petrus ambulat non causatur ab aliqua notitia intuitiva, quia nullam habeo; ergo sequitur quod illud iudicium non habeo.
+
+Respondetur quod doctores ultra speciem /87b/ coguntur ponere unum habitum ex notitia intuitiva derelictum quo quis inclinatur, ita quod sic dicunt: quod ex qualibet notitia intuitiva quae non multum debilis natus est derelinqui unus habitus, et ille habitus inclinat ad causandum iudicium de re praeterita ut praeterita est; ut sicut de notitia et cursus natum est causari iudicium de re praeterita, et ad causationem illius iudicii concurrerent illae species et habitus cum potentia.
+
+Secundum dubium: si recordatio terminaretur ad iudicium recordantis, ut puta quod vidi Petrum loquentem, sequeretur quod numquam fieret nisi prius intuitive cognoverim actum meum, puta quod habuerim notitiam abstractivam et speciem, et ultra ergo notitiam intuitivam; sed hoc est contra experientiam, et ideo sequitur quod numquam quis recordatur nisi habuerit actum reflexum supra suum actum. Et istud dubium est difficillimum, sed posset fieri argumentum quod multa cognoscimus abstractive quae non cognoscimus intuitive.
+
+Sed videndum est in qua potentia invenitur actus memorandi, id est quae potentia vocatur memoria. Ideo dico quod duplex est memoria. Quaedam est intellectiva, quae est ipse intellectus habens omnia requisita ad actum memorandi; sed alia /88a/
 
 <!--
 ## Apparatus Criticus Reference
@@ -2120,5 +2134,11 @@ Page 86a: Impossibile ] sic (Impossibile est quod intellectus vel phantasia utat
 Page 86a: cognosco. Stat ] sic (mediantibus quibus cognosco. Stat aliquod complexum unitive quod numquam alias cognovit, bene tamen cognovit partes intuitive); manuscript has '//' between 'cognosco' and 'stat', with elliptical syntax (e.g. 'cognoscere' understood after 'Stat', or 'cognosco // stat' corrupt for 'cognoscat')
 Page 86b: abstractivam ] leg. astrc̄tiam (sufficit ad notitiam abstractivam)
 Page 86b: ad ] emend. ab (sed feratur ad obiectum complexum); cf. 86b above: "ita quod feratur ad aliquod obiectum incomplexum"
+Page 87a: heri ] leg. eri (Contra: recordor quod Petrus heri ambulabat)
+Page 87a: heri ] leg. eri (quod recordor quod Petrus heri ambulabat)
+Page 87a: Primum ] emend. p3 (Primum dubium est: nam est regula alias dicta); scribe wrote 'p3' ('patet') for 'pm̄' ('primum'), cf. 87a above: "adhuc sunt duo dubia" and 87b below: "Secundum dubium"
+Page 87b: non multum debilis ] sic (ex qualibet notitia intuitiva quae non multum debilis); 'est' omitted
+Page 87b: cognoverim ] emend. cognoveri (nisi prius intuitive cognoverim actum meum); nasal stroke omitted before line-end 'ac-/tum', shifting to first person alongside 'meum' and 'habuerim'
+Page 87b: intuitivam ] del. intuitiaꝫ intuitiaꝫ (et ultra ergo notitiam intuitivam); repeated in the manuscript
 
 -->

@@ -1922,7 +1922,23 @@ Pro solutione notandum est quod est pulchra difficultas: qualem formaret concept
 
 Pro solutione notandum est quod Gregorius in primo dicit quod praeter species veras causatas ab ipsis rebus ponendae sunt species fictae, quae causantur ab istis speciebus et ab intellectu, et postea conceptus causatus ab illis speciebus fictis dicitur conceptus fictus. Declaro hoc: ut habeo speciem albedinis causatam ab hac albedine, et habeo speciem illius figurae quae est nasus, et habeo speciem pedis alicuius equi, et caetera; ex istis multis speciebus potest intellectus causare unam tertiam speciem quae vocabitur species ficta, et ex illa specie causabo unum conceptum qui repraesentabit mihi elephantem. Et ista dicuntur a Gregorio, et allegat Augustinum.
 
-Sed contra: nihil facit hoc, quia quaero: vel illa /86a/
+Sed contra: nihil facit hoc, quia quaero: vel illa /86a/ notitia est communis vel singularis; sed nullum istorum est dicendum; ergo. Patet quod non sit communis, quia possum formare unam notitiam quae repraesentabit mihi tres; non singularis, quia quaero cuius elephantis.
+
+Respondetur probabiliter quod ille conceptus non est alicuius elephantis, sed dico quod erit una notitia unitiva qua cognoscam illa quae alias cognovi intuitive. Ut cognovi albedinem talem intuitive, et cognovi talem figuram, et caetera: dico quod cognosco illa abstractive, et ultra possum cognoscere omnia illa unitive quae cognovi intuitive. Ex quo sequitur quod non cognosco elephantem, sed cognosco omnia illa unitive quae alias cognovi intuitive.
+
+Dico ulterius contra Gregorium quod non est necesse ponere speciem fictam quam ponit, sed mediantibus illis speciebus veris intellectus format unum conceptum unitivum, et potest vocari conceptus unitivus fictus. Unde ponitur talis propositio:
+
+> Impossibile est quod intellectus vel phantasia utatur pluribus speciebus intelligibilibus vel phantasticis mediantibus quibus cognosco. Stat aliquod complexum unitive quod numquam alias cognovit, bene tamen cognovit partes intuitive.
+
+Dico ulterius quod si velis dicere quod ex hac albedine /86b/ quae mihi repraesentatur, et ex hoc capite, et caetera, Deus potest facere unum elephantem, tunc dico quod cognosco elephantem. Et si arguatur: "Non cognovisti alias intuitive; ergo", distinguo: aut secundum partem, et sic nego; aut secundum totum, et sic concedo. Modo dico quod cognovisse secundum partes sufficit ad notitiam abstractivam; tamen standum est in prima solutione, quae est melior.
+
+Tertia quaestio: qualiter recordamur de aliquo quod fecimus?
+
+Pro solutione videndum est qualis est iste actus qui vocatur actus recordandi. Unde dico quod actus recordandi non est actus incomplexus, ita quod feratur ad aliquod obiectum incomplexum, sed feratur ad obiectum complexum, ideo est notitia complexa; nam recordor me vidisse Iohannem, me cognovisse Petrum, ideo tales notitiae sunt complexae, id est feruntur in obiectum complexum.
+
+Secundo dico quod iste actus recordandi videtur esse quaedam notitia iudicativa.
+
+Tertio dico quod actus recordandi habet obiectum. Et si quaeras de obiecto, dico quod praeteritum est suum obiectum, id est res praeterita. Et si quaeras quae res praeterita vel qualiter, respondetur quod actus recordandi habet duplex obiectum, scilicet mediatum et immediatum: obiectum immediatum est actus cognoscentis, sed mediatum est res praeterita quae fuit cognita. /87a/
 
 <!--
 ## Apparatus Criticus Reference
@@ -2099,5 +2115,10 @@ Page 85a: haberem ] leg. haerem (quia sequeretur quod haberem notitiam abstracti
 Page 85b: contra: ipsum formare ] sic (sed communem elephantem, /85b/ contra: ipsum formare conceptum trium elephantum); elliptical construction (e.g. 'pono' omitted before 'ipsum formare'), shifting to first person in 'repraesentaret mihi'
 Page 85b: praeter ] emend. prepter (quod praeter species veras causatas ab ipsis rebus)
 Page 85b: nihil ] leg. michil (Sed contra: nihil facit hoc)
+Page 86a: mihi ] leg. michi (quae repraesentabit mihi tres)
+Page 86a: Impossibile ] sic (Impossibile est quod intellectus vel phantasia utatur pluribus speciebus intelligibilibus vel phantasticis mediantibus quibus cognosco); context may expect 'Possibile', cf. 86a above: "sed mediantibus illis speciebus veris intellectus format unum conceptum unitivum"
+Page 86a: cognosco. Stat ] sic (mediantibus quibus cognosco. Stat aliquod complexum unitive quod numquam alias cognovit, bene tamen cognovit partes intuitive); manuscript has '//' between 'cognosco' and 'stat', with elliptical syntax (e.g. 'cognoscere' understood after 'Stat', or 'cognosco // stat' corrupt for 'cognoscat')
+Page 86b: abstractivam ] leg. astrc̄tiam (sufficit ad notitiam abstractivam)
+Page 86b: ad ] emend. ab (sed feratur ad obiectum complexum); cf. 86b above: "ita quod feratur ad aliquod obiectum incomplexum"
 
 -->

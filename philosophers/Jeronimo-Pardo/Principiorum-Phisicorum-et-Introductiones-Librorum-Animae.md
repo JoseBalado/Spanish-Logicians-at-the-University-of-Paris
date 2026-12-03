@@ -1970,7 +1970,17 @@ De notitia iudicativa posset quaeri quomodo et a quo causatur. Dico quod potest 
 
 Dico ulterius quod iudicium propositionis contingentis potest causari per quemdam discursum, ut iudicium de tenebra potest causari per quemdam discursum, ut visum est. Et multa quae dicta sunt in *Posterioribus* possunt applicari hic.
 
-De iudiciis erroneis dubium est a quo causantur. Pro cuius declaratione facio unum argumentum: et volo quod intellectus habeat notitiam hominis et asini; tunc quaero qualiter potest causari iudicium erroneum ab illis duobus. Unde dico: somniantes habent notitias simplices, scilicet de illis qui somniant de monte aureo; similiter illa iudicia quae facit somnians non causantur a notitia intuitiva; ergo contra dictum commune, scilicet quod iudicium propositionis contingentis causatur a notitia intuitiva vel ab habitu causato ex notitiis intuitivis, in quaestione quare, nisi teneatur opinio Gregorii, scilicet quod notitia terminatur ad speciem, et cum /89a/
+De iudiciis erroneis dubium est a quo causantur. Pro cuius declaratione facio unum argumentum: et volo quod intellectus habeat notitiam hominis et asini; tunc quaero qualiter potest causari iudicium erroneum ab illis duobus. Unde dico: somniantes habent notitias simplices, scilicet de illis qui somniant de monte aureo; similiter illa iudicia quae facit somnians non causantur a notitia intuitiva; ergo contra dictum commune, scilicet quod iudicium propositionis contingentis causatur a notitia intuitiva vel ab habitu causato ex notitiis intuitivis, in quaestione quare, nisi teneatur opinio Gregorii, scilicet quod notitia terminatur ad speciem, et cum /89a/ apparet quod qui cognoscit speciem cognoscit rem. Unde ponitur talis propositio seu regula:
+
+> Notitiae rerum similium natae sunt causare iudicium erroneum quod una res est alia.
+
+Ut habeam notitiam imperfectam de hac albedine, et ponatur una alia loco illius, iudicabo quod est illamet quae praeerat; ideo habeo iudicium erroneum. Ideo dico quod tenentes opinionem Gregorii bene salvant iudicia erronea de somniantibus, quia ille qui somniat cognoscit suum phantasma, et habet similitudinem cum re cuius est phantasma, et propter similitudinem iudicat quod videt rem, quamvis non videt nisi phantasma.
+
+Quaeritur: cum infinitae species sunt in intellectu, cur una magis causat notitiam abstractivam quam alia? Ad hanc quaestionem dant aliqui multas solutiones, quarum prima est aliquorum qui dicunt quod ideo est quia una species est fortior et intensior quam alia; ideo magis movet ad intellectionem quam alia. Ista solutio non satisfacit: licet ita sit quod una species sit intensior quam alia, quia illa species est vel fuit causata ab obiecto propinquiori seu a potentia magis disposita et non impedita, tamen nos experimur quod aliquando de re de qua minus fuit derelicta species multum intensa magis cognoscimus quam de specie habita ex obiecto propinquiori.
+
+Alia solutio est pro qua supponitur una distinctio, videlicet quod aliqua potentia dicitur libera duobus modis: uno participative, /89b/ alio modo essentialiter. Unde voluntas dicitur libera essentialiter, quia quantum est de se potest agere et non agere; sed aliae potentiae, scilicet intellectus et phantasia, dicuntur potentiae liberae participative, quia mediante imperio voluntatis operantur illae potentiae. Et hoc est exceptis cognitionibus subitis, quia certum est quod nos aliquando habemus cognitiones quae non sunt imperatae a voluntate. Et dicunt isti quod non solum intellectus dicitur participative liber, sed etiam quae sicut intellectiva, puta habitus et species. Ex quo inferunt quod causa quare magis intelligunt per unam speciem quam per aliam est quia voluntas utitur illa specie quam alia.
+
+Sed contra istud arguitur sic insolubiliter: vos dicitis quod intellectus utitur magis una specie quam alia propter imperium voluntatis. Tunc sic: vel voluntatem uti illa specie est quod voluntas imperet intellectui quod habeat cognitionem de tali re cuius est ipsa species, vel voluntatem uti illa specie est quod voluntas concurrat mere libere cum intellectu ad causandum illam notitiam. Non secundum, quia nullus diceret quod voluntas est causa partialis notitiae, sed solum causat volitiones aut nolitiones, aut effective et mere libere. Si dicas primum, scilicet quod voluntas dicitur uti illa specie pro quanto imperat intellectui quod consideret de illa re cuius est illa species: contra, aut imperat cognitionem illam vel illam; sed hoc est falsum; ergo, quia omne imperium praesupponit /90a/
 
 <!--
 ## Apparatus Criticus Reference
@@ -2164,6 +2174,12 @@ Page 88b: sine habitu ] emend. cum habitu (ex notitiis abstractivis sine habitu 
 Page 88b: sine ipsa ] emend. cum īpa (vel sine ipsa notitia intuitiva); see preceding note
 Page 88b: in quaestione quare ] conj. ...oneʒ q̄re (ex notitiis intuitivis, in quaestione quare, nisi teneatur opinio Gregorii); smudged in the manuscript
 Page 88b: terminatur ] conj. t̄īat̄ (scilicet quod notitia terminatur ad speciem, et cum); smudged in the manuscript
-Page 88b: cum ] conj. cū (ad speciem, et cum /89a/); continues on 89a ("quod apparet quod qui cognoscit speciem cognoscit rem")
+Page 88b: cum ] conj. cū (ad speciem, et cum /89a/); continues on 89a ("apparet quod qui cognoscit speciem cognoscit rem")
+Page 89a: apparet ] del. quod apparet (et cum /89a/ apparet quod qui cognoscit); first 'quod' struck in the manuscript
+Page 89b: liber ] emend. libere (non solum intellectus dicitur participative liber)
+Page 89b: quae sicut intellectiva ] sic (sed etiam quae sicut intellectiva, puta habitus et species); elliptical construction ('dicuntur participative libera' understood from the preceding clause)
+Page 89b: habitus ] del. habitus habitus (puta habitus et species); first 'habitus' struck in the manuscript
+Page 89b: utitur illa specie quam alia ] sic (quia voluntas utitur illa specie quam alia); 'magis' understood from the preceding clause
+Page 89b: omne ] emend. esse (ergo, quia omne imperium praesupponit); Pardo wrote 'eē' for 'oē', cf. 90a: "cognitionem; ergo illud imperium praesupponit cognitionem"
 
 -->

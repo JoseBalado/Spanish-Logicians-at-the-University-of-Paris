@@ -1952,7 +1952,25 @@ Respondetur quod doctores ultra speciem /87b/ coguntur ponere unum habitum ex no
 
 Secundum dubium: si recordatio terminaretur ad iudicium recordantis, ut puta quod vidi Petrum loquentem, sequeretur quod numquam fieret nisi prius intuitive cognoverim actum meum, puta quod habuerim notitiam abstractivam et speciem, et ultra ergo notitiam intuitivam; sed hoc est contra experientiam, et ideo sequitur quod numquam quis recordatur nisi habuerit actum reflexum supra suum actum. Et istud dubium est difficillimum, sed posset fieri argumentum quod multa cognoscimus abstractive quae non cognoscimus intuitive.
 
-Sed videndum est in qua potentia invenitur actus memorandi, id est quae potentia vocatur memoria. Ideo dico quod duplex est memoria. Quaedam est intellectiva, quae est ipse intellectus habens omnia requisita ad actum memorandi; sed alia /88a/
+Sed videndum est in qua potentia invenitur actus memorandi, id est quae potentia vocatur memoria. Ideo dico quod duplex est memoria. Quaedam est intellectiva, quae est ipse intellectus habens omnia requisita ad actum memorandi; sed alia /88a/ est sensitiva, quae est phantasia habens omnia requisita ad actum memorandi.
+
+Notandum quod memoria ipsius intellectus dependet ex memoria phantasiae, ut plurimum, et ponitur talis propositio:
+
+> Actus intelligendi dependet ab actu phantasiandi et in esse et in conservari pro statu isto.
+
+Ex quo sequitur quod indispositio vel bona dispositio in phantasia facit hominem bene vel male memorari. Unde illae species phantasticae secundum talem dispositionem sunt quae, si deperdantur, intellectus non potest memorari.
+
+Sed quaeritur quare, quando homo vult memorari, non potest memorari, et quando non vult, memoratur. Dico quod ratio est quia, cum quis nimis affectat memorari, tunc fatigatur et phantasia perturbatur, ita quod species illa quae debet causare actum memorandi non potest approximare se, et ita non fit actus memorandi; sed postea, quando quiescit, species non perturbatur, et tunc causat illa species actum memorandi. Et haec de memoria.
+
+Nunc quaeritur ex quibus causatur compositio et divisio in intellectu, et discursus. Unde compositio est propositio mentalis affirmativa, divisio vero vocatur propositio mentalis negativa; discursus est ex una inferre aliam. Tunc videtur quod causantur ex notitiis simplicibus in repraesentando, et ponitur talis regula:
+
+> Quandocumque intellectus /88b/ potest cognoscere divisive, potest cognoscere unitive.
+
+De notitia iudicativa posset quaeri quomodo et a quo causatur. Dico quod potest primo modo causari ab alia iudicativa. Patet, nam assensu praemissarum causatur assensus conclusionis. Secundo dico quod ex notitiis intuitivis simplicibus causantur notitiae iudicativae. Tertio dico quod notitiae abstractivae possunt causare iudicia propositionum necessariarum. Dico quarto quod iudicia propositionum contingentium non possunt causari ex notitiis abstractivis sine habitu notitiae intuitivae vel sine ipsa notitia intuitiva.
+
+Dico ulterius quod iudicium propositionis contingentis potest causari per quemdam discursum, ut iudicium de tenebra potest causari per quemdam discursum, ut visum est. Et multa quae dicta sunt in *Posterioribus* possunt applicari hic.
+
+De iudiciis erroneis dubium est a quo causantur. Pro cuius declaratione facio unum argumentum: et volo quod intellectus habeat notitiam hominis et asini; tunc quaero qualiter potest causari iudicium erroneum ab illis duobus. Unde dico: somniantes habent notitias simplices, scilicet de illis qui somniant de monte aureo; similiter illa iudicia quae facit somnians non causantur a notitia intuitiva; ergo contra dictum commune, scilicet quod iudicium propositionis contingentis causatur a notitia intuitiva vel ab habitu causato ex notitiis intuitivis, in quaestione quare, nisi teneatur opinio Gregorii, scilicet quod notitia terminatur ad speciem, et cum /89a/
 
 <!--
 ## Apparatus Criticus Reference
@@ -2140,5 +2158,12 @@ Page 87a: Primum ] emend. p3 (Primum dubium est: nam est regula alias dicta); sc
 Page 87b: non multum debilis ] sic (ex qualibet notitia intuitiva quae non multum debilis); 'est' omitted
 Page 87b: cognoverim ] emend. cognoveri (nisi prius intuitive cognoverim actum meum); nasal stroke omitted before line-end 'ac-/tum', shifting to first person alongside 'meum' and 'habuerim'
 Page 87b: intuitivam ] del. intuitiaꝫ intuitiaꝫ (et ultra ergo notitiam intuitivam); repeated in the manuscript
+Page 88a: causat ] emend. cāt̄ (et tunc causat illa species actum memorandi); scribe wrote passive 'cāt̄' ('causatur') before subject 'illa species' and accusative 'actum memorandi'
+Page 88b: causatur assensus ] emend. cauſant̄ ꝫ aſenſu (nam assensu praemissarum causatur assensus conclusionis)
+Page 88b: sine habitu ] emend. cum habitu (ex notitiis abstractivis sine habitu notitiae intuitivae); manuscript has 'ſine hab...' struck out before 'cum habitu' and another struck phrase beneath the line, slipping into 'cum' after 'non possunt causari'; cf. 88b below: "quod iudicium propositionis contingentis causatur a notitia intuitiva vel ab habitu causato ex notitiis intuitivis"
+Page 88b: sine ipsa ] emend. cum īpa (vel sine ipsa notitia intuitiva); see preceding note
+Page 88b: in quaestione quare ] conj. ...oneʒ q̄re (ex notitiis intuitivis, in quaestione quare, nisi teneatur opinio Gregorii); smudged in the manuscript
+Page 88b: terminatur ] conj. t̄īat̄ (scilicet quod notitia terminatur ad speciem, et cum); smudged in the manuscript
+Page 88b: cum ] conj. cū (ad speciem, et cum /89a/); continues on 89a ("quod apparet quod qui cognoscit speciem cognoscit rem")
 
 -->

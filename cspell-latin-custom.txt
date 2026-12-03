@@ -1607,6 +1607,7 @@ Isoscheles
 istamet
 istemet
 iudicativa
+iudicativae
 iudicativam
 iudicativis
 iudicativum

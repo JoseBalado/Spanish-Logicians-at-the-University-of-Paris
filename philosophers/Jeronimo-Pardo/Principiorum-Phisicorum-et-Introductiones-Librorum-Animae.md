@@ -2002,6 +2002,22 @@ Affectio dividitur, quia quaedam est affectio appetitus intellectivi, puta volun
 
 /91a/
 
+Sed proprietates istarum sequuntur, quarum prima est: isti actus causantur naturaliter et non libere.
+
+Secunda proprietas: praesupponunt actus sentiendi.
+
+Contra: ille qui famet prosequitur obiectum, et tamen non habet cognitionem cibi; igitur.
+
+Pro solutione huius argumenti est advertendum quid est fames et quid est sitis. Unde Aristoteles in secundo *De anima* definit famem sic: fames est appetitus calidi et sicci, et sitis est appetitus humidi et frigidi. Sed quaerendum est, quod est magnum dubium apud doctores, quid proprie sit ille appetitus. Et aliqui respondent quod fames est unus actus appetitus sensitivi exterioris. Ex quo sequitur quod, postquam est actus sensitivi exterioris, debet praesupponere sensationem exteriorem.
+
+Sed contra: quando aliquis famet, non habet aliquam sensationem exteriorem, posito quod non cepit cibum in tota vita sua, ita quod unus puer sit qui numquam comederit. Ad hoc respondet quidam doctor, et duplex est sensatio: quaedam est intrinseca, alia vero extrinseca; tunc dicit quod ille habet sensationem intrinsecam, puta percipit actionem partis in aliam partem.
+
+Sed istam solutionem non credo esse veram. Unde dico quod fames non est aliquis actus elicitus appetitus sensitivi cibi, sed fames est quidam languor consurgens ex defectu illorum quia requiruntur ad naturam; ideo non est aliquis appetitus cibi; et si potentia sensitiva percipit illum languorem, sequitur dolor magnus. Et si dicas quod Aristoteles dicit quod fames est appetitus, et caetera, /91b/ respondetur quod, si illa definitio intelligatur de naturali appetitu, ita quod sit sensu, fames est appetitus simplex naturalis, et sic concedo, et dico quod non requirit cognitionem. Et dico quod triplex est appetitus: naturalis, qui est inclinatio rei, ut dicitur primo *Physicorum*; alius est appetitus sensitivus; tertius vero est appetitus rationalis. Vel potest dici ad Aristotelem quia fames est quidam appetitus sensitivus per concomitantiam, id est ad illum languorem natus est sequi quidam appetitus calidi et sicci, puta si cognoscat calidum et siccum. Et consimiliter dicatur de siti, scilicet quod est quidam languor, et caetera.
+
+Tertia proprietas: actus sensitivi non causatur totaliter a potentia, sed etiam ab obiecto; nam secundum quod obiectum est conveniens, statim sequitur prosecutio, et si sit disconveniens, statim refugit. Et si dicatur quod causantur isti actus ab obiecto, dico quod ratio est quia talis actus sequitur ex convenientia vel disconvenientia obiecti, et ideo necesse est ponere quod obiectum causet partialiter, et non est repraesentare potentiae quin prosequatur, si sit obiectum conveniens.
+
+Alius est actus appetitus intellectivi, qui vocatur voluntas. Et iste actus est duplex, quia quidam vocatur volitio seu amor, alius vocatur nolitio seu odium. Ex quo infero quod non est idem dicere 'nolle' et 'velle', quia 'nolle' dicit actum positivum contrarium ipsi 'velle', sed 'non velle' vel 'nolle' non dicit nisi privationem et negationem actus, et 'non nolle' dicit negationem de ly 'nolle'. Et omnis actus voluntatis continetur sub /92a/
+
 <!--
 ## Apparatus Criticus Reference
 * conj.    (coniectura)  : Text is unreadable; this is an educated guess.
@@ -2205,5 +2221,12 @@ Page 90a: antequam ] conj. nnq̃ʒ (ad producendum unum antequam alium); cf. 90a
 Page 90b: sit ] emend. sive (sive affectio sit cognitio); Pardo repeated 'sive' for 'sit', cf. 90b above: "quod volitio sit cognitio"
 Page 90b: intellectivi ] emend. sensitivi (quaedam est voluntatis, id est appetitus intellectivi); cf. 90b above: "quaedam est affectio appetitus intellectivi, puta voluntatis; alia est affectio appetitus sensitivi"
 Page 90b: convenientis ] emend. disconvenientis (prosecutiva obiecti convenientis); cf. 90b above: "quaedam vocatur prosecutio rei convenientis; alia est fuga obiecti disconvenientis"
+Page 91a: ita quod ] emend. itaque quod (ita quod unus puer sit qui numquam comederit)
+Page 91b: simplex ] leg. snple (fames est appetitus simplex naturalis); cf. 82b: "quod vocatur conceptus simplex in identitate"
+Page 91b: sensitivus ] del. sensitivus sensitivus (quidam appetitus sensitivus per concomitantiam); repeated across the line break
+Page 91b: languor ] leg. la. (scilicet quod est quidam languor, et caetera); abbreviated by suspension before '&c̄.'
+Page 91b: prosecutio ] leg. prossegutio (statim sequitur prosecutio)
+Page 91b: 'non nolle' ] del. non velle (et 'non nolle' dicit negationem de ly 'nolle'); 've' struck and 'no' added above it in the manuscript
+Page 91b: Et omnis actus voluntatis ] del. et omnis actus voluntatis et omnis actus voluntatis (Et omnis actus voluntatis continetur sub); repeated in the manuscript
 
 -->

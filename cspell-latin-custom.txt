@@ -2232,6 +2232,7 @@ propositionalis
 propositionaliter
 propriissime
 propulsione
+prosecutiva
 protitulavit
 protoparens
 provintiam
@@ -2881,6 +2882,7 @@ Tegni
 telatium
 temporata
 temptativus
+tendentiae
 tendentiam
 tepiditatem
 terminali

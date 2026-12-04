@@ -1980,7 +1980,27 @@ Quaeritur: cum infinitae species sunt in intellectu, cur una magis causat notiti
 
 Alia solutio est pro qua supponitur una distinctio, videlicet quod aliqua potentia dicitur libera duobus modis: uno participative, /89b/ alio modo essentialiter. Unde voluntas dicitur libera essentialiter, quia quantum est de se potest agere et non agere; sed aliae potentiae, scilicet intellectus et phantasia, dicuntur potentiae liberae participative, quia mediante imperio voluntatis operantur illae potentiae. Et hoc est exceptis cognitionibus subitis, quia certum est quod nos aliquando habemus cognitiones quae non sunt imperatae a voluntate. Et dicunt isti quod non solum intellectus dicitur participative liber, sed etiam quae sicut intellectiva, puta habitus et species. Ex quo inferunt quod causa quare magis intelligunt per unam speciem quam per aliam est quia voluntas utitur illa specie quam alia.
 
-Sed contra istud arguitur sic insolubiliter: vos dicitis quod intellectus utitur magis una specie quam alia propter imperium voluntatis. Tunc sic: vel voluntatem uti illa specie est quod voluntas imperet intellectui quod habeat cognitionem de tali re cuius est ipsa species, vel voluntatem uti illa specie est quod voluntas concurrat mere libere cum intellectu ad causandum illam notitiam. Non secundum, quia nullus diceret quod voluntas est causa partialis notitiae, sed solum causat volitiones aut nolitiones, aut effective et mere libere. Si dicas primum, scilicet quod voluntas dicitur uti illa specie pro quanto imperat intellectui quod consideret de illa re cuius est illa species: contra, aut imperat cognitionem illam vel illam; sed hoc est falsum; ergo, quia omne imperium praesupponit /90a/
+Sed contra istud arguitur sic insolubiliter: vos dicitis quod intellectus utitur magis una specie quam alia propter imperium voluntatis. Tunc sic: vel voluntatem uti illa specie est quod voluntas imperet intellectui quod habeat cognitionem de tali re cuius est ipsa species, vel voluntatem uti illa specie est quod voluntas concurrat mere libere cum intellectu ad causandum illam notitiam. Non secundum, quia nullus diceret quod voluntas est causa partialis notitiae, sed solum causat volitiones aut nolitiones, aut effective et mere libere. Si dicas primum, scilicet quod voluntas dicitur uti illa specie pro quanto imperat intellectui quod consideret de illa re cuius est illa species: contra, aut imperat cognitionem illam vel illam; sed hoc est falsum; ergo, quia omne imperium praesupponit /90a/ cognitionem; ergo illud imperium praesupponit cognitionem, et per consequens prius habet cognitionem quam voluntas imperet, quia ad hoc quod voluntas imperet cognitionem Sortis, oportet prius quod cognoscam Sortem.
+
+Si dicis: "Dico quod imperat cognitionem distinctam et habet cognitionem confusam", contra: vel illa cognitio confusa imperatur a voluntate, vel non. Si dicis quod sic, ergo per illam cognitionem tandem devenietur ad unam quae non habuit imperium, vel erit processus in infinitum. Si dicas quod non, quaeritur quare magis fuit causata una quam alia, et sic semper remanet difficultas.
+
+Ad istud argumentum potest dici quod, sicut dicunt doctores, quod non est dabilis ratio quare ignis prius causet unum gradum caloris quam alium, nisi quia ignis determinatur a Deo ad producendum unum antequam alium, sic etiam dicendum est de speciebus: quod, licet aliquando voluntas imperet intellectui intelligere unam rem mediante alia, tamen deveniendum est ad aliquam speciem quae movebit intellectum, de qua non est danda causa nisi quia Deus sic ordinavit.
+
+Sequitur de passionibus ipsius animae. Nunc videndum est de affectionibus ipsius animae. Et dico quod affectionis tres sunt proprietates, quarum prima est: affectio est actus ipsius appetitus correspondentis potentiae cognitivae.
+
+Secunda proprietas: affectiones non sunt cognitiones, quod est contra Adam Goddam, qui dicit contrarium, sed bene praesupponuntur /90b/ cognitiones: ut volitio est una affectio, dico quod volitio non est cognitio, sed praesupponit cognitionem.
+
+Tertia proprietas: affectiones non repraesentant ea quorum sunt affectiones naturaliter proprie. Ex quo sequitur quod affectiones non significant illa quorum sunt affectiones, ut volitio non significat rem volitam; sequitur etiam quod volitio non repraesentat rem volitam. Dico ulterius quod proprie volitiones dicuntur habere tendentiam in obiecta, tamen illa tendentia non debet repraesentare obiectum. Et ideo bene dicunt doctores quod quaelibet potentia appetitiva est caeca, ut in suis actibus; quod sic intelligitur, id est: actus potentiarum appetitivarum non sunt similitudines rerum. Et si quaeras in quo fundantur doctores ad dicendum haec, respondetur quod sunt duae tendentiae in obiectum: una est potentiae cognitivae per cognitionem, alia potentiae appetitivae per affectionem; et illa potentia non potest esse nisi obiectum sit primo ostensum; et propter hoc doctores non volunt concedere quod volitio sit cognitio, sive affectio sit cognitio.
+
+Affectio dividitur, quia quaedam est affectio appetitus intellectivi, puta voluntatis; alia est affectio appetitus sensitivi. Et ista est duplex, quia quaedam vocatur prosecutio rei convenientis; alia est fuga obiecti disconvenientis. Et de istis ponuntur primo divisiones per arborem, deinde proprietates.
+
+* **Affectio**
+  * quaedam est voluntatis, id est appetitus intellectivi
+  * quaedam vero appetitus sensitivi
+    * prosecutiva obiecti convenientis
+    * fuga obiecti disconvenientis
+
+/91a/
 
 <!--
 ## Apparatus Criticus Reference
@@ -2181,5 +2201,9 @@ Page 89b: quae sicut intellectiva ] sic (sed etiam quae sicut intellectiva, puta
 Page 89b: habitus ] del. habitus habitus (puta habitus et species); first 'habitus' struck in the manuscript
 Page 89b: utitur illa specie quam alia ] sic (quia voluntas utitur illa specie quam alia); 'magis' understood from the preceding clause
 Page 89b: omne ] emend. esse (ergo, quia omne imperium praesupponit); Pardo wrote 'eē' for 'oē', cf. 90a: "cognitionem; ergo illud imperium praesupponit cognitionem"
+Page 90a: antequam ] conj. nnq̃ʒ (ad producendum unum antequam alium); cf. 90a above: "quare ignis prius causet unum gradum caloris quam alium"
+Page 90b: sit ] emend. sive (sive affectio sit cognitio); Pardo repeated 'sive' for 'sit', cf. 90b above: "quod volitio sit cognitio"
+Page 90b: intellectivi ] emend. sensitivi (quaedam est voluntatis, id est appetitus intellectivi); cf. 90b above: "quaedam est affectio appetitus intellectivi, puta voluntatis; alia est affectio appetitus sensitivi"
+Page 90b: convenientis ] emend. disconvenientis (prosecutiva obiecti convenientis); cf. 90b above: "quaedam vocatur prosecutio rei convenientis; alia est fuga obiecti disconvenientis"
 
 -->

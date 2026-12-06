@@ -1778,6 +1778,7 @@ nolendum
 nolita
 noliti
 nolitio
+nolitione
 nolitionem
 nolitiones
 nolitionis
@@ -3056,6 +3057,7 @@ volendi
 volendo
 volendum
 volibile
+volibilia
 volibilis
 volitae
 volitam

@@ -2016,7 +2016,23 @@ Sed istam solutionem non credo esse veram. Unde dico quod fames non est aliquis 
 
 Tertia proprietas: actus sensitivi non causatur totaliter a potentia, sed etiam ab obiecto; nam secundum quod obiectum est conveniens, statim sequitur prosecutio, et si sit disconveniens, statim refugit. Et si dicatur quod causantur isti actus ab obiecto, dico quod ratio est quia talis actus sequitur ex convenientia vel disconvenientia obiecti, et ideo necesse est ponere quod obiectum causet partialiter, et non est repraesentare potentiae quin prosequatur, si sit obiectum conveniens.
 
-Alius est actus appetitus intellectivi, qui vocatur voluntas. Et iste actus est duplex, quia quidam vocatur volitio seu amor, alius vocatur nolitio seu odium. Ex quo infero quod non est idem dicere 'nolle' et 'velle', quia 'nolle' dicit actum positivum contrarium ipsi 'velle', sed 'non velle' vel 'nolle' non dicit nisi privationem et negationem actus, et 'non nolle' dicit negationem de ly 'nolle'. Et omnis actus voluntatis continetur sub /92a/
+Alius est actus appetitus intellectivi, qui vocatur voluntas. Et iste actus est duplex, quia quidam vocatur volitio seu amor, alius vocatur nolitio seu odium. Ex quo infero quod non est idem dicere 'nolle' et 'velle', quia 'nolle' dicit actum positivum contrarium ipsi 'velle', sed 'non velle' vel 'nolle' non dicit nisi privationem et negationem actus, et 'non nolle' dicit negationem de ly 'nolle'. Et omnis actus voluntatis continetur sub /92a/ nolendi vel volendi; et desiderium non est alius actus a volitione vel nolitione, sed dicitur desiderium quia est rei futurae. Item, amor amicitiae est amor quo amo aliquid non propter aliquid. Unde licet omnis actus contineatur sub istis duobus, tamen secundum quod est alius et alius modus amandi, est aliud et aliud nomen sibi imponitur, et continetur sub istis duobus.
+
+Item, volitio est duplex, scilicet complexa et incomplexa: ut si volo aliquid in ordine ad aliud, est volitio complexa; et volitio qua volo aliquid simpliciter, et volitio incomplexa, est quando volo aliquid in ordine ad aliud. Et volitio complexa vocatur a Scoto volitio comparativa. Et per hoc solvit Scotus talem rationem, videlicet utrum aliquis posset velle impossibile. Dicit ad hoc Scotus in secundo distinguendo: aut quod possit velle impossibile volitione comparativa, et sic dico quod sic; aut volitione simplici, et sic dico quod non. Et adverte quod haec difficultas dependet ex difficultate tacta incomplexe significabilibus, videlicet utrum impossibilia sint intelligibilia. Et tamen, quidquid sit, dico quod impossibilia non sunt intelligibilia nec volibilia.
+
+Sed communiter contra: Lucifer voluit se esse aequalem Deo. Nego. Unde si dicatur: "Illa volitio terminabatur ad velle, scilicet ad esse aequalem Deo", negatur. Et dico quod illa volitio habet pro obiecto possibilia per modum impossibilis sive impossibiliter se habentia, et eo peccavit Lucifer, puta propter volendum modum affirmationis. /92b/ Et si quaeratur quid volebat Lucifer, dico quod volebat illa, scilicet esse aequalem Deo, per modum affirmationis.
+
+Tunc ponuntur proprietates istorum actuum, quarum prima est: isti actus libere et non naturaliter producuntur a voluntate. Et si quaeras in quo consistit libertas voluntatis, dico quod in hoc quod potest prius elicere volitionem vel non elicere.
+
+Secunda proprietas: isti duo actus, velle et nolle, non requirunt obiectum esse conveniens vel disconveniens. Pro quo est notandum quod non eodem modo aliquod obiectum dicitur esse conveniens vel disconveniens appetitui sensitivo et voluntati, quia quod aliquod obiectum sit conveniens vel disconveniens appetitui sensitivo habet ex natura sua; sed obiectum dici conveniens vel disconveniens voluntati non habet ex natura sua, sed quia est volitum vel nolitum.
+
+Tertia proprietas est quod actus volendi et nolendi non causantur partialiter ab obiecto.
+
+Quarta proprietas est: actus nolendi et volendi praesupponunt cognitionem praeviam; ideo nihil est volitum nisi praecognitum. Et si quaeras qualiter debet esse cognitio, pro solutione ponitur una propositio:
+
+> Voluntas potest componere ubi intellectus numquam composuit.
+
+Ut ad hoc quod voluntas velit hominem currere, non requiritur quod apprehenderit hominem currere, sed sufficit quod intellectus cognoverit hominem currere, ut dicunt doctores quod Lucifer cognoscebat se et aequalitatem et Deum, quantum sufficit /93a/
 
 <!--
 ## Apparatus Criticus Reference
@@ -2228,5 +2244,9 @@ Page 91b: languor ] leg. la. (scilicet quod est quidam languor, et caetera); abb
 Page 91b: prosecutio ] leg. prossegutio (statim sequitur prosecutio)
 Page 91b: 'non nolle' ] del. non velle (et 'non nolle' dicit negationem de ly 'nolle'); 've' struck and 'no' added above it in the manuscript
 Page 91b: Et omnis actus voluntatis ] del. et omnis actus voluntatis et omnis actus voluntatis (Et omnis actus voluntatis continetur sub); repeated in the manuscript
+Page 92a: nolendi vel volendi ] leg. nollendi vel vollendi (continetur sub /92a/ nolendi vel volendi); 'actu' omitted across the page break
+Page 92a: in ordine ad aliud ] sic (volitio incomplexa, est quando volo aliquid in ordine ad aliud); context expects 'non in ordine ad aliud', cf. 92a above: "ut si volo aliquid in ordine ad aliud, est volitio complexa"
+Page 92b: volendi et nolendi ] emend. uollendi et nollendo (actus volendi et nolendi non causantur); Pardo wrote '-o' for '-i' in 'nollendo', cf. 92b below: "actus nolendi et volendi praesupponunt"
+Page 92b: hominem currere ] sic (sed sufficit quod intellectus cognoverit hominem currere); context expects 'hominem et currere', cf. 47a: "sed sufficit quod intellectus prius cognoverit panem et comedere" and 92b below: "quod Lucifer cognoscebat se et aequalitatem et Deum"
 
 -->

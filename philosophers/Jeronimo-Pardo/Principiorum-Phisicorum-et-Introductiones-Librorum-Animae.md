@@ -16,9 +16,9 @@ keywords: >-
 ---
 
 
-# PRINCIPIORUM PHYSICORUM
+# [PRINCIPIORUM PHYSICORUM]
 
-## Est de ente naturali
+## [De qualitatibus virtualibus]
 
 /3b/
 
@@ -34,9 +34,9 @@ Ex quo sequitur conclusio quod quando illa caliditas piperis producit
 caliditatem in lingua, caliditas producta non est eiusdem speciei
 cum producenti, et ista opinio est tenenda.
 
-## Nunc restat videre de Relatione quae est quoddam ens convenienti naturali, et non ostendemus relationes in communi, quia nullus dubitat quin infinitae relationes conveniant cuilibet enti naturali:
+## [De relatione et loco]
 
-Sed videndum est signanter qui de una Relatione quae vocatur locus. Unde locus dicitur convenire rebus naturalibus. Et notandum est quod locus sic definitur:
+Nunc restat videre de Relatione quae est quoddam ens convenienti naturali, et non ostendemus relationes in communi, quia nullus dubitat quin infinitae relationes conveniant cuilibet enti naturali; sed videndum est signanter qui de una Relatione quae vocatur locus. Unde locus dicitur convenire rebus naturalibus. Et notandum est quod locus sic definitur:
 
 > Locus est superficies continens aliquod corpus.
 
@@ -71,9 +71,7 @@ Dicitur notanter "excepto caelo ultimo, est in loco", quia ultimum, secundum par
 
 Et pro declaratione istius propositionis, notandum est quod dicit Scotus, in secundo, quod quatuor conveniunt alicui corpori secundum quod corpus duobus modis potest considerari.
 
-### Uno modo potest considerari aliquod corpus ut est mathematicum:
-
-Unde aliquod corpus considerari a mathematico secundum quod est longum, latum et profundum. Ex quo sequitur quod mathematicus, considerans hominem, non considerat ipsum ut est longus, latus et profundus.
+Uno modo potest considerari aliquod corpus ut est mathematicum. Unde aliquod corpus considerari a mathematico secundum quod est longum, latum et profundum. Ex quo sequitur quod mathematicus, considerans hominem, non considerat ipsum ut est longus, latus et profundus.
 
 Et secundum hoc sibi conveniunt quatuor:
 
@@ -94,9 +92,7 @@ Contra: Vinum est commensurative in vase, et tamen non facit distare latera ipsi
 
 Nego consequentiam: et ratio est quia sic intelligitur quod faciat distare, quia vino existente in vase, necesse est latera distare. Unde dico quod si nec vinum nec aliquod corpus esset in vase, necesse esset latera vasis contiguari. Unde natura sic coordinavit quod necesse est omne corpus esse contiguum vel continuum alteri. Volo dicere quod in philosophia est inconveniens concedere quod sit aliquid corpus quod non contiguetur, vel continuetur alteri corpori; et hoc est quod communiter dicitur: quod non est dandum vacuum.
 
-### Secundo modo consideratur aliquod corpus in quantum naturale est:
-
-Id est, in quantum est compositum ex materia et forma substantiali, et sic convenit corpori unum, scilicet, esse in loco naturali vel violenter.
+Secundo modo consideratur aliquod corpus in quantum naturale est, id est, in quantum est compositum ex materia et forma substantiali, et sic convenit corpori unum, scilicet, esse in loco naturali vel violenter.
 
 Pro cuius declaratione dixit dominus Scotus quod quodlibet corpus, exceptis caelis, in quantum est compositum, habet formam substantialem et determinatas qualitates, propter quod natum est magis conservari in /6a/ in loco sibi convenienti, quod habet qualitates sibi convenientes, quam in habenti qualitates sibi disconvenientes.
 
@@ -120,9 +116,9 @@ Ex quo sequitur quod si Deus poneret terram super aerem et aquam, et infra terra
 
 Ex quo solvitur unum quodlibetum: Quare est quod si aliquis esset in profundo maris, non moveretur ex pondere aquae? Dico quod ratio est quia illa aqua est naturaliter sita. Hoc supposito, videre naturali de quantitate, et de qualitate, et de eius loco.
 
-## Nunc restat videre de mutationibus per quas adquirit res naturalis eius quantitatem et qualitatem et relationem:
+## [De mutatione et motu]
 
-Pro cuius declaratione notandum est quod differunt motus et mutatio, quia se habent sicut superius et /7a/ inferius. Unde omnis motus est mutatio, sed non econtra. Et si dicas quid intelligis per mutationem, dico quod mutari est "Aliter se habere nunc quam prius". Id est, quando aliquid recipit aliquam formam quam prius non habebat, tunc dicitur mutari, sive illa forma sit substantialis sive accidentalis, sive sit qualitas sive relatio. Verbi gratia, ut ego nunc sum albus, et postea efficior niger, tunc dicor mutari, quia habeo nigredinem quam prius non habebam.
+Nunc restat videre de mutationibus per quas adquirit res naturalis eius quantitatem et qualitatem et relationem. Pro cuius declaratione notandum est quod differunt motus et mutatio, quia se habent sicut superius et /7a/ inferius. Unde omnis motus est mutatio, sed non econtra. Et si dicas quid intelligis per mutationem, dico quod mutari est "Aliter se habere nunc quam prius". Id est, quando aliquid recipit aliquam formam quam prius non habebat, tunc dicitur mutari, sive illa forma sit substantialis sive accidentalis, sive sit qualitas sive relatio. Verbi gratia, ut ego nunc sum albus, et postea efficior niger, tunc dicor mutari, quia habeo nigredinem quam prius non habebam.
 
 Contra istam definitionem facio duo media. Et primo sic: si definitio esset bona, sequeretur quod quando Sortes producitur, mutaretur. Sed hoc est falsum; igitur. Probatur antecedens: Sortes habet aliquam formam quam prius non habebat, quia Sortes habet albedinem quam prius non habebat, quod patet quia Sortes prius non erat; igitur.
 
@@ -193,9 +189,9 @@ Exemplum: ponamus quod una caliditas decem partium acquiratur successive. Dico q
 facta esse. Et breviter resolvendo dico quod quaelibet forma quae habet
 fieri successive habet factum esse in instanti. Similiter applicare habet /9b/ hoc ad destructionem successivam, nam post quodlibet destrui successive est, destructum est, ut declarabatur de acquisitione.
 
-## Nunc videndum est de speciebus mutationis et similiter de speciebus motus:
+### [De sex speciebus mutationis et motus]
 
-Unde sex solent poni species mutationis, scilicet: generatio et corruptio, augmentatio, diminutio, alteratio et loci mutatio. Et primo ostendendum est de generatione. Unde dico quod generatio est duplex: quaedam simpliciter, quaedam secundum quid. Unde generatio simpliciter vocatur, a philosophis, generatio qua generatur substantia. Sed generatio secundum quid vocatur generatio per quam producitur aliquod accidens, sive illud sit quantitas sive qualitas. Notandum quod in philosophia quando dicitur generatio, intelligitur de generatione simpliciter dicta. Ex quo sequitur quod non proprie dicitur quod albedo generatur.
+Nunc videndum est de speciebus mutationis et similiter de speciebus motus. Unde sex solent poni species mutationis, scilicet: generatio et corruptio, augmentatio, diminutio, alteratio et loci mutatio. Et primo ostendendum est de generatione. Unde dico quod generatio est duplex: quaedam simpliciter, quaedam secundum quid. Unde generatio simpliciter vocatur, a philosophis, generatio qua generatur substantia. Sed generatio secundum quid vocatur generatio per quam producitur aliquod accidens, sive illud sit quantitas sive qualitas. Notandum quod in philosophia quando dicitur generatio, intelligitur de generatione simpliciter dicta. Ex quo sequitur quod non proprie dicitur quod albedo generatur.
 
 Similiter corruptio capitur duobus modis: uno modo pro corruptione simpliciter, alio modo pro corruptione secundum quid. Corruptio simpliciter vocatur corruptio substantiae, et secundum quid accidentis. Et dico quod in tota philosophia, quando loquimur de corruptione, intelligitur de corruptione substantiae. Ex quo sequitur quod si inveniatur alicubi quod accidentia corrumpuntur, debet intelligi secundum quid. Unde corruptio aliquando capitur large pro omni destructione /10a/ alicuius, sive sit substantia sive accidens, et pro declaratione quaero aliquas quaestiones, quarum prima est: Utrum anima intellectiva proprie dicatur creari.
 
@@ -244,13 +240,11 @@ Tertio: Habet qualitatem per alterationem.
 
 Quarto: Habet locum per loci mutationem.
 
-## Nunc restat ostendere quot sunt species motus
+Nunc restat ostendere quot sunt species motus. Unde dicit Aristoteles, quinto *Physicorum*, quod "ad tria praedicamenta est motus per se, scilicet ad quantitatem et /12b/ qualitatem et ubi", vult dicere quod "ad quantitatem est motus", id est quantitas acquiritur per motum, id est successive, et pars post partem. Qualitas et successive acquiritur per motum, id est acquiritur pars post partem, et hoc vult dicere Aristoteles "Ad quantitatem est motus, et ad ubi est motus", id est motus sive ubi successive acquiritur.
 
-Unde dicit Aristoteles, quinto *Physicorum*, quod "ad tria praedicamenta est motus per se, scilicet ad quantitatem et /12b/ qualitatem et ubi", vult dicere quod "ad quantitatem est motus", id est quantitas acquiritur per motum, id est successive, et pars post partem. Qualitas et successive acquiritur per motum, id est acquiritur pars post partem, et hoc vult dicere Aristoteles "Ad quantitatem est motus, et ad ubi est motus", id est motus sive ubi successive acquiritur.
+### [Quaestiones et divisio motus in naturalem, violentum et neutralem]
 
-## Circa praedicta quaero aliquas quaestiones
-
-Prima est utrum sit de intentione Aristotelis quod quaelibet quantitas acquiratur per motum necessario, et quaelibet qualitas et quodlibet ubi.
+Circa praedicta quaero aliquas quaestiones. Prima est utrum sit de intentione Aristotelis quod quaelibet quantitas acquiratur per motum necessario, et quaelibet qualitas et quodlibet ubi.
 
 Dico non vult habere hoc, sed vult habere quod quantitas potest successive acquiri, et qualitas et ubi.
 
@@ -258,9 +252,7 @@ Secunda quaestio: Utrum concederet Aristoteles quod forma substantialis posset a
 
 Dico quod dubium est, et hoc videbitur in materia de intensione formarum. Dico tamen quod si acquiratur successive ad eam, scilicet substantialem, est vere motus.
 
-### Notandum ulterius quod mutatio consideratur ex parte formae quae per ipsam acquiritur, et tunc dicunt philosophi quod est triplex, scilicet naturalis et violenta et neutralis:
-
-Unde mutatio naturalis, illa quae est conveniens rei naturali. Exemplum ut si aqua deperdat caliditatem, illa deperditio est sibi conveniens, ideo est naturalis. Sed mutatio violenta est illa quae est disconveniens rei naturali. Exemplum ut si aqua fiat calida, illa mutatio est disconveniens quia inclinatur ad oppositum. Sed mutatio neutralis est seu indifferens, et illa /13a/ quae non est disconveniens magis quam conveniens. Et aliquae species mutationum possunt dividi, ut motuum localium: alius naturalis, alius violenti, alius neutralis.
+Notandum ulterius quod mutatio consideratur ex parte formae quae per ipsam acquiritur, et tunc dicunt philosophi quod est triplex, scilicet naturalis et violenta et neutralis. Unde mutatio naturalis, illa quae est conveniens rei naturali. Exemplum ut si aqua deperdat caliditatem, illa deperditio est sibi conveniens, ideo est naturalis. Sed mutatio violenta est illa quae est disconveniens rei naturali. Exemplum ut si aqua fiat calida, illa mutatio est disconveniens quia inclinatur ad oppositum. Sed mutatio neutralis est seu indifferens, et illa /13a/ quae non est disconveniens magis quam conveniens. Et aliquae species mutationum possunt dividi, ut motuum localium: alius naturalis, alius violenti, alius neutralis.
 
 Similiter de alteratione, et quia de hoc est difficultas, videndum est per ordinem de istis motibus. Unde motus naturalis localis rei est motus per quem res naturalis tendit ad suum bonum locum, et sibi convenientem et naturalem, quantum potest. Unde locus naturalis ei est in quo res naturalis nata est conservari, de quo ponitur talis propositio:
 
@@ -300,9 +292,9 @@ Respondetur quod quando animal potest impedire motum quem facit, convenit aliter
 
 Notandum quod philosophus utitur duobus terminis, scilicet quod aliquid dicitur mutari duobus modis: uno 'subiective', alio 'terminative'. Unde illud vocatur 'mutari subiective' quod est subiectum commune in transmutatione, ut quando aqua recipit caliditatem, et prius habebat frigiditatem, et dico quod talis aqua dicitur mutari subiective. Sed illud mutatur 'terminative' seu 'obiective' quod deperditur vel acquiritur. Et breviter terminus ad quem, vel illud quod est terminus ad quem, dicitur mutari terminative. Unde aliquid dicitur generari duobus modis: uno subiective, alio terminative. Subiective dicitur generari materia quae recipit formam quam prius non habebat, sed illud dicitur generari terminative quod est terminus ad quem generationis, sive illud sit forma sive compositum.
 
-## Postquam visum est de motibus qui conveniunt rei naturali, oportet /14b/ videre de duratione mutationis:
+## [De duratione mutationis: de tempore et instanti]
 
-Unde istae mutationes dicuntur mensurari tempore vel in instanti. Unde tempus est mensura motuum successivorum. Ex quo sequitur quod motum fieri in tempore, et motum mensurari tempore, et motum esse in tempore, idem sunt.
+Postquam visum est de motibus qui conveniunt rei naturali, oportet /14b/ videre de duratione mutationis. Unde istae mutationes dicuntur mensurari tempore vel in instanti. Unde tempus est mensura motuum successivorum. Ex quo sequitur quod motum fieri in tempore, et motum mensurari tempore, et motum esse in tempore, idem sunt.
 
 Sed quaereret aliquis quid intelligitur per mensurari tempore. Dico quod aliquid
 alio mensurari est quantitatem unius cognoscere per quantitatem alterius. Sicut ulna mensurat pannum, id est per quantitatem ulnae cognoscis quantitatem panni, ex quo sequitur corollarium, quod motum mensurari tempore non est aliud quam quantitatem motus cognoscere per quantitatem temporis. Exemplum ut dictus communiter quod motus quo vado usque ad Sanctum Dionisium mensuratur una hora, id est cognosco quantitatem illius motus per quantitatem unius horae.
@@ -319,9 +311,9 @@ eam mensurabitur mutatio indivisibilis.
 
 ## Sequitur de causis
 
-## Nunc de causis rerum naturalium videndum est
+### [De quattuor generibus causarum]
 
-Unde causa est ad cuius esse sequitur aliud, scilicet effectus. Sed quaero quid est ad causam sequi effectum. Dico quod ad causam sequi effectum est ex ea, aut per eam, aut ab ea, aut gratia eius aliquid fieri et esse in hoc quod dictum est tangitur quadruplex causa, scilicet materialis, formalis, efficiens, et finalis.
+Nunc de causis rerum naturalium videndum est. Unde causa est ad cuius esse sequitur aliud, scilicet effectus. Sed quaero quid est ad causam sequi effectum. Dico quod ad causam sequi effectum est ex ea, aut per eam, aut ab ea, aut gratia eius aliquid fieri et esse in hoc quod dictum est tangitur quadruplex causa, scilicet materialis, formalis, efficiens, et finalis.
 
 Primo, cum dicitur, ex ea tangitur causa materialis, unde causa materialis subiectum /15b/ materia communiter sumpta idem penitus sunt. Unde causa materialis sic definitur ab Aristotele:
 
@@ -478,6 +470,8 @@ Ex quo habemus talem regulam resolutorie quod quidquid potest Deus cum causa sec
 
 Sortes facit domum propter pecunias, Deus potest supplere istam causam finalem, et volente Deo nihil aliud quam ipse esse finem domus, suppleret causalitatem causae finalis.
 
+### [Divisiones causarum]
+
 Secunda divisio causarum: quaedam in actu, quaedam in potentia. Unde causa in actu est quae simul existit cum suo effectu, et ista causa importatur per participium praesentis, ut 'domificans', Aristoteles comedens. Sed in potentia est quae non actualiter causat, licet bone potest causare, et ista importatur per verbale terminatum in 'or' ut 'domificator', 'amator', et sic de caeteris.
 
 Tertia divisio causarum: quaedam est per se, quaedam per accidens. Unde causa per se est illa quae ad aliquem effectum ex natura sua inclinatur, et causalitatis notione est expressa in qua definitione tanguntur duae conditiones requisitae ad hoc quod aliqua causa sit per se: prima quod sit ex natura sua ordinata ad talem effectum. Ex quo sequitur quod si lapis descendat de alto et frangat alicui caput, non vocatur causa de per se, sed de per accidens fractionis capitis, quia ex natura sua lapis non ordinatur ad frangendum capita. Sed bene ex /21a/ natura sua ordinatur ad descendendum deorsum.
@@ -536,6 +530,8 @@ Secunda regula:
 
 Et per hoc differunt a causis essentialiter subordinatis quae dicuntur habere causalitates alterius rationis, et dicuntur habere causalitates eiusdem rationis, quia una potest tantum augeri quod suppleat vicem alterius. Sed dicuntur alterius rationis quia una non potest augeri tantum in sua virtute ut possit agere sine alia a qua dependet in agendo, ut intellectus et obiectum sunt causae essentialiter subordinatae in producendo notitiam, tamen non potest intellectus augeri in sua virtute quod ageret sine subiecto. /23b/
 
+### [De fortuna et casu]
+
 Causarum per accidens quaedam dicitur fortuna, quaedam vero casus, quaedam vero neutra. Unde fortuna est causa per accidens secundum propositum eorum quae raro accidunt et alicuius gratia. Causa per accidens id est quae ex natura sua ad talem effectum non ordinatur.
 
 Ideo prima conditio requisita ad fortunam est quod sit causa per accidens, ex quo est corollarium quod nulla causa quae ex natura sua ordinatur ad aliquem effectum dicitur esse fortuna respectu illius effectus. Exemplum ut quod ignis calefaciat respectu huius quod calefacere non est fortuna, quia ex natura sua ordinatur ad calefaciendum, id est, ad totum effectum dicitur notanter secundum propositum in quo tangitur.
@@ -564,9 +560,7 @@ Tertia: quia est causa effectus qui raro accidit.
 
 Quarta: quia illud producit quod est gratia alicuius seu propter hoc. Ex quo sequitur quod falsa est opinio vulgarium qui dicunt fortunam esse unam deam. Sequitur secundo quod male dicens fortunam seipsum maledicit, quia ipsae est fortuna.
 
-## Nunc videndum est quid est casus:
-
-Ubi prius est notandum quod casus et fortuna se habent sicut superius et inferius, quia omnis fortuna est casus sed non econtra. Unde casus [est] causa per accidens eorum quae raro accidunt, et alicuius gratia cuius effectus immediate vel mediate accidit propter intentionem causae liberae.
+Nunc videndum est quid est casus, ubi prius est notandum quod casus et fortuna se habent sicut superius et inferius, quia omnis fortuna est casus sed non econtra. Unde casus est causa per accidens eorum quae raro accidunt, et alicuius gratia cuius effectus immediate vel mediate accidit propter intentionem causae liberae.
 
 Dicitur notanter in definitione 'causa per accidens' per quod tangitur prima conditio casus, quae est quod sit causa per accidens. Et per hoc solvitur una quaestio utrum luna sit causa per accidens respectu sui eclipsis. /25a/
 
@@ -594,6 +588,8 @@ Quae sic glossatur:
 
 Id est cuius effectus non est alicuius gratia sive non est notabilis bonitatis vel malitiae, ut fuit dictum superius. Ut si eundo ad cameram offendam lapidem vel offendatur a parvo lapide. Tunc sunt causae per accidens /26b/ neutra, id est nec casus nec fortuna.
 
+### [De causa propinqua et remota, naturali et libera]
+
 Item causarum quaedam vocantur propinquae, quaedam remota. Unde causa remota est quae communi nomine nominatur vel inter quam et suum effectum multae interiacent causae. Exemplum ut domificator dicitur causae remota domus, quia communi nomine nominatur. Et etiam effectus vocatur communisque communi nomine nominatur, dicendo domus, quia domificator et domus sunt termini communes. Notandum quod causa remota vocatur causa universalis et effectus etiam vocatur universalis, de quo effectu dat Aristoteles secundo *Physicorum* talem regulam:
 
 > Si aliquis quaerat per causarum universalem respondens per effectum universalem, et econtra.
@@ -604,9 +600,7 @@ Sed vocamus /27a/ causam particularem in philosophia illam, quae ex natura sua, 
 
 Alio modo dicitur causa remota quoniam inter ipsam et effectum multae sunt causae. Exemplum ut patruus meus dicitur causa remota mei quia inter ipsum et me fuerunt avus, pater meus, et mater mea. Et per oppositum dicitur causa propinqua, quia causa propinqua est quae singulariter nomine nominatur, vel inter eam et effectum non interiacent multae causae. Ideo tangitur hic quod dupliciter aliqua causa potest dici propinqua.
 
-## Item causarum quaedam est causa naturalis et quaedam est causa libera:
-
-Unde causa naturalis est illa quae, quantum est de se, necessario necessitate suae, naturae agit.
+Item causarum quaedam est causa naturalis et quaedam est causa libera. Unde causa naturalis est illa quae, quantum est de se, necessario necessitate suae, naturae agit.
 
 Dicitur notanter 'necessario' et caetera quia regula est apud theologos quod omnis causa secunda mere contingenter agit, quia Deus potest suspendere suam actionem. Ex quo sequitur quod non volo habere quod causa naturalis necessario agat, sed necessario agit quantum est ex natura sua, et hoc passo debite approximato et non impedito, quia apud philosophantes habetur ista regula:
 
@@ -638,9 +632,7 @@ Notandum est tamen quod 'natura' a communiter loquentibus capitur tribus modis: 
 
 Tertio modo capitur 'natura' pro ordine omnium agentium naturalium, et hoc modo capitur cum dicitur "natura abhorret hoc", id est vacuum, et ideo est quia Deus sic disposuit ea quod omnia sunt contigua vel continua.
 
-## Secunda quaestio: qualiter est fugiendum in causis?
-
-Pro solutione est notandum quod natura, scilicet Deus, sic ordinavit ut quandocumque causa particularis disponeret ad aliquem effectum conducendum, et illae causae particulares non possent illum effectum producere, causa naturalis universalis, puta caelum, tales effectum produceret, et sic caelum non posset talem effectum supplere.
+Secunda quaestio: qualiter est fugiendum in causis? Pro solutione est notandum quod natura, scilicet Deus, sic ordinavit ut quandocumque causa particularis disponeret ad aliquem effectum conducendum, et illae causae particulares non possent illum effectum producere, causa naturalis universalis, puta caelum, tales effectum produceret, et sic caelum non posset talem effectum supplere.
 
 Deus ipse gloriosus fecit tale pactum cum tota natura quod ipsemet produceret talem effectum. Volo dicere quod sunt ista tria, scilicet causae particulares, caelum, et Deus gloriosus: caelum est ad supplendum in potentiam causarum secundarum seu particularium, et Deus ad supplendum in potentiam omnium agentium naturalium. Ex quo sequitur quod si quaereretur de aliquo effectu a quo producitur, si non scias causam particulares, unde sit, aut debeo dicere quod a caelo, et si non possis salvare quod sit a caelo, debeo dicere quod talis effectus producitur a Deo.
 
@@ -654,7 +646,9 @@ Secundum exemplum: manus habet decem gradus frigiditatis in isto loco et approxi
 
 Respondetur quod recurrendum est ad ipsum Deum qui taliter dirigit agens naturale quod prius corrumpat unum gradum quam alium, reliqua de causis in *De intensione formarum*.
 
-## FINIS PRINCIPIORUM PHYSICORUM
+**FINIS PRINCIPIORUM PHYSICORUM**
+
+---
 
 /29b/
 
@@ -662,9 +656,9 @@ Respondetur quod recurrendum est ad ipsum Deum qui taliter dirigit agens natural
 
 Viso de ente naturali in communi, videndum est consequenter de speciebus entis naturalis. Unde entia naturalia sunt multiplicia: quaedam inanimata, alia vero animata. De inanimatis non faciemus specialem mentionem, sed applicentur ea quae dicta sunt; de animatis vero erit praesens speculatio, quae quidem non parvae utilitatis erit pro libris *De anima*.
 
-## Nunc videndum est quid est anima:
+## [De definitione animae]
 
-Quo declarato habebimus animatorum cognitionem. Unde anima est definita dupliciter ab Aristotele, et primo sic:
+Nunc videndum est quid est anima, quo declarato habebimus animatorum cognitionem. Unde anima est definita dupliciter ab Aristotele, et primo sic:
 
 > Anima est actus corporis physici organici potentia vitam habentis.
 
@@ -699,6 +693,10 @@ Tunc ponitur talis regula:
 > Omne agens naturale quod est sufficiens in actu primo producit actum secundum.
 
 Quia omne agens debite approximatum et necessario agit, et est bonum principium ad probandum quod intellectus semper producit intellectiones, et similiter angelus. Et arguitur: sic anima sufficienter est in actu primo ad producendum suas intellectiones, et angelus ad intellegendum se ipsum; igitur semper intellegit se, et anima semper producit suas intellectiones cum nullum sit impedimentum. /31b/
+
+## [Prima divisio animae: De potentiis animae]
+
+### [De potentia vegetativa]
 
 Nunc habito quid est anima, restat dividere ipsam per duas divisiones: prima divisio quoad suas potentias; secunda quoad eius accidentia. Pro intellectione primae notandum est quod anima sic dividitur quoad potentias: potentiarum animae quaedam est potentia vegetativa, alia est sensitiva, et alia intellectiva. De potentia vegetativa ponitur talis propositio:
 
@@ -736,7 +734,7 @@ Unde nutritio est conversio nutrimenti in substantiam /33a/ aliti propter salute
 
 Et natura intellectiva et ista potentia habet quattuor vires, scilicet digestivam, attractivam, et expulsivam, et retentivam, unde virtus digestiva est virtus per quam digestum nutrimentum ut materia eius informetur forma nutriti. Attractiva vero est virtus ipsius animae per quam attrahit illud quod est necessarium de nutrimento. Sed retentiva est virtus ipsius animae per quam qui retinet nutrimentum quam tunc requaeritur ad debitam digestionem. Sed expulsiva est virtus animae per quam expellit illud quod est superfluum ad salutem ipsius viventis.
 
-Sed potentia augmentativa est quod [actus] est augmentari, unde augmentatio est transversio nutrimenti in substantiam aliti priusquam fuerit deperditum propter salutem ipsius /33b/ nutriti.
+Sed potentia augmentativa est quod actus est augmentari, unde augmentatio est transversio nutrimenti in substantiam aliti priusquam fuerit deperditum propter salutem ipsius /33b/ nutriti.
 
 Dicit notanter "prius fuerit deperditum", nam non omnis conversio est augmentatio, sed oportet quod prius convertatur de nutrimento quanquam met nutrimentum perdat de substantia sua. Unde sic est imaginandum quod umquam aliquid nutritur quin perdat aliquid de sua substantia, requiritur ad augmentationem quod plus acquiratur quam deperdatur. Et de ista augmentativa et diminutiva de qua loquimur.
 
@@ -754,7 +752,11 @@ Dico quod non, unde ipsa anima inquantum potest operari diversimode /34a/ potest
 
 > Omnia viventia principaliter denominantur viventia a potentia vegetativa.
 
-Ita quod nihil magis cognoscitur vivens aliquid esse eminens quam per actum potentiae vegetativae, puta per nutrire, augmentare, generare. Sed alia est potentia sensitiva, de qua ponitur propositio:
+Ita quod nihil magis cognoscitur vivens aliquid esse eminens quam per actum potentiae vegetativae, puta per nutrire, augmentare, generare.
+
+### [De potentia sensitiva]
+
+Sed alia est potentia sensitiva, de qua ponitur propositio:
 
 > Potentia sensitiva invenitur in omnibus animatis, tam anima sensitiva quam intellectiva.
 
@@ -890,6 +892,8 @@ Tertia proprietas: secundum quosdam ista potentia irrationalis habet organum, qu
 
 Exemplum: Sortes famescit, et habet panem proper se et Plato removet sibi panem. Ibi sunt duo volita: unum est carere illo pane, et hoc est volitum a potentia concupiscibili; aliud volitum est tale offendens, scilicet Plato, et est volitum ab irascibili. Et dicit Scotus quod illud velle non est proprie refugium, sed est unum velle imperiosum.
 
+### [De potentia rationali: De intellectu]
+
 Item, potentiarum rationalium quaedam est intellectiva, alia est appetitiva.
 
 De intellectiva ponuntur aliquae proprietates. Prima proprietas: potentia intellectiva sive intellectus, quia idem sunt, est potentia immaterialis, ita quod non dependet ab aliquo organo in operando. 
@@ -962,7 +966,7 @@ Secunda propositio:
 
 Nam ista est propositio catholica, quod quidquid Deus producit ad extra producit libere et contingenter et ut volens, ut si Deus creet notitiam sui in intellectu meo, non causat nisi mere libere et contingenter. Et hoc est quod dicit auctoritas divi Aurelii Augustini: si vult, videtur; si non vult, non videtur, id est si vult, causabit suam notitiam, et si non vult, non causabit suam notitiam.
 
-Dicitur notanter "tam absolutum quam respectivum", quia quodlibet ens creatum, sive sit absolutum sive respectivum, potest esse obiectum motivum mei intellectus. Dico notanter "cuius terminus non est Deus", pro cuius declaratione est /45a/ notandum quod aliquae relationes sunt quae terminantur ad Deum, ut dependentia qua ego dependeo a Deo fundatur in me et terminatur ad Deum. Dico quod illa dependentia et similes relationes non sunt obiecta motiva mei intellectus, et ideo est quia relationes effective causantur [a] fundamento et termino. Sed sic est quod Deus non potest esse obiectum motivum; igitur nec relatio. Ideo bene dicitur "cuius terminus non est Deus".
+Dicitur notanter "tam absolutum quam respectivum", quia quodlibet ens creatum, sive sit absolutum sive respectivum, potest esse obiectum motivum mei intellectus. Dico notanter "cuius terminus non est Deus", pro cuius declaratione est /45a/ notandum quod aliquae relationes sunt quae terminantur ad Deum, ut dependentia qua ego dependeo a Deo fundatur in me et terminatur ad Deum. Dico quod illa dependentia et similes relationes non sunt obiecta motiva mei intellectus, et ideo est quia relationes effective causantur a fundamento et termino. Sed sic est quod Deus non potest esse obiectum motivum; igitur nec relatio. Ideo bene dicitur "cuius terminus non est Deus".
 
 Item dicit Aristoteles in tertio huius: intellectuum quidam est intellectus possibilis, quidam est intellectus agens. Intellectus agens sic definitur ab Aristotele: est qui est potens omnia facere; sed intellectus possibilis est quo possunt omnia fieri.
 
@@ -993,6 +997,8 @@ Declaro hoc primo: si intellectus consideret de Sorte, phantasia versatur et cir
 Ex quo patet quod bene dicitur communiter quod intellectus mei numquam intelligit universale nisi phantasia versetur circa aliquod singulare illius universalis. Et hoc provenit propter ordinem intellectus et phantasiae, et talis ordo est propter peccatum primi parentis.
 
 Ex quo sequitur quod causalis, quia apparet nobis quod antequam intelligamus universale, est quod necesse est intelligentem phantasmata speculare. Et quia phantasia semper phantasiatur circa aliquod singulare, ideo apparet nobis quod intellectus concipit singulare.
+
+### [De potentia appetitiva rationali: De voluntate]
 
 Item potentia appetitiva rationalis dicitur esse voluntas, nam cuilibet potentiae cognitivae correspondet sua appetitiva. Sed sic quod intellectus est potentia cognitiva; ergo sibi correspondet aliqua appetitiva, et illam vocamus voluntatem. Quae quidem voluntas est idem realiter cum ipso intellectu, et distinguuntur formaliter secundum Reales, sed secundum Nominales solum distinguuntur ratione. Et ad videndum naturam istius potentiae appetitivae ponuntur eius proprietates.
 
@@ -1035,6 +1041,8 @@ Sexta proprietas voluntatis est: voluntas est perfectissima et regina omnium pot
 * Quinta: voluntas est tam potens quod potest habere nolitionem comparativam.
 * Sexta: voluntas est regina potentiarum.
 
+### [De potentia motiva localiter]
+
 /48a/
 
 Alia est potentia motiva localiter, quae potentia non est aliud quam ipsa anima intellectiva in hominibus. Est duplex: quaedam est motiva organica, alia est motiva non organica.
@@ -1043,11 +1051,11 @@ Unde potentia motiva organica est quae habet movere unam partem post aliam, id e
 
 Alia est potentia motiva non organica, et est quae movet omnes partes simul, et non unam mediante alia, ubicumque pro libito voluntatis.
 
-Contra: non est in anima ponenda, ergo. Antecedens patet, quia nullus est qui sic possit moveri; ergo non est ponenda. Nego consequentiam, et ratio est quia nunc non exercet actum suum, tamen aliquando in beatitudine. Unde dicunt omnes theologi quod beatus movebitur per potentiam motivam non organicam, modo capio unam propositionem Aristotelis, secundo *De generatione*, naturae [ac glorificandae], in quantum potest, nisi manifestative appareat contrarium.
+Contra: non est in anima ponenda, ergo. Antecedens patet, quia nullus est qui sic possit moveri; ergo non est ponenda. Nego consequentiam, et ratio est quia nunc non exercet actum suum, tamen aliquando in beatitudine. Unde dicunt omnes theologi quod beatus movebitur per potentiam motivam non organicam, modo capio unam propositionem Aristotelis, secundo *De generatione*, natura dignificanda est, in quantum potest, nisi manifestative appareat contrarium.
 
 Sed sic est quod magna est dignitas in anima rationali quod habeat istam potentiam motivam non organicam; ergo ponenda est potentia motiva non organica in anima rationali. Licet in ista vita potentia motiva non organica non exerceat actum, non sequitur quod non est ponenda. Et haec de prima figura potentiarum.
 
-## Sequitur de divisione animae quo ad eius potentias
+### Sequitur de divisione animae quo ad eius potentias
 
 /48b/
 
@@ -1108,6 +1116,8 @@ Sed sic est quod magna est dignitas in anima rationali quod habeat istam potenti
   * organica
   * non organica
 
+## [Secunda divisio animae: De speciebus]
+
 /49a/
 
 Nunc sequitur alia divisio in qua ostendentur accidentia ipsius animae. Ideo ponitur talis divisio: accidentium quaedam dicuntur species, quaedam vero actus seu operationes, alia autem passiones, alia habitus.
@@ -1138,6 +1148,8 @@ Notandum quod species dividitur, quia quaedam est species sensibilis sensus exte
   * sensibilis sensus exterioris
   * phantastica sensus interioris
   * intelligibilis seu intellectus
+
+### [De speciebus sensibilibus sensuum exteriorum]
 
 /50a/
 
@@ -1281,7 +1293,7 @@ Ut si visibile producat suas species per aerem et occurrat aqua, tunc ibi refran
 
 > Quando aliquid producit suas species per aliquod medium et occurrit medium rarius, tunc illa res apparet maior quam est.
 
-Ut si aliquod visibile producat suas species per aquam et postea per aerem, illud visibile existens in aqua apparebit maius. Exemplum: ut si ponatur truncus in aqua, apparebit maior. Item dico quod tunc illud videbitur ubi non /57a/ videretur si praecise fuisset [in uno medio]. Patet: et capiatur pelvis plena aqua, et supponatur turonus infra; tunc videbitur ab aliqua distantia ubi non videretur si non fuisset ibi aqua, et hoc propter rationem specierum.
+Ut si aliquod visibile producat suas species per aquam et postea per aerem, illud visibile existens in aqua apparebit maius. Exemplum: ut si ponatur truncus in aqua, apparebit maior. Item dico quod tunc illud videbitur ubi non /57a/ videretur si praecise fuisset in uno medio. Patet: et capiatur pelvis plena aqua, et supponatur turonus infra; tunc videbitur ab aliqua distantia ubi non videretur si non fuisset ibi aqua, et hoc propter rationem specierum.
 
 Secunda regula:
 
@@ -1485,6 +1497,8 @@ Id est quantitas est illud quod requiritur ad hoc quod agens corporeum patiatur,
 
 Prima utrum si albedo esset separata /64b/ a quantitate, posset sentiri. Dico quod non. Contra: quantitas non concurrit cum albedine ad causandum speciem albedinis; ergo albedo sine quantitate potest sentiri. Nego consequentiam, et ratio est quia licet non concurrat ad causandum suam speciem. Tamen est ratio quare requiritur ad hoc quod possit agere; ideo est causa sine qua non.
 
+### [De specie phantastica seu phantasmate]
+
 Alia est species phantastica, quae vocatur apud doctores 'phantasma'. Unde phantasma est species rei existens in organo phantasiae vel in spiritibus ipsius animalis. De quo phantasmate pono tres propositiones.
 
 > Phantasma non est actus phantasiandi seu imaginatio aliqua, quia nos nihil cogitantes habemus plura phantasmata, et non habemus tales actus.
@@ -1587,6 +1601,8 @@ Et per istam propositionem declarantur multi casus. Nam ex forte imaginatione ca
 
 Alia quaestio: unde est quod aliqui homines existentes in locis tenebrosis credunt mirabiles sonos audire quos non audiunt, et videre mirabilia quae non vident? Pro solutione notandum est quod sunt aliqui homines, et signanter melancholici qui habent humores multum nigros, et phantasma existens in illis habet maiorem activitatem quam in aliis. Propter quod illi habentes phantasmata vel de somniis vel de aliis rebus /68b/ fortiter agunt, propter quod credunt audire sonum, et sic de speciebus phantasticis.
 
+### [De speciebus intelligibilibus]
+
 Nunc videndum est de speciebus intelligibilibus, de quibus pono tres propositiones, quarum prima est:
 
 > Species intelligibilis non est actus intelligendi, sive sit habitus sive non.
@@ -1666,6 +1682,10 @@ Sequitur de secundo accidente ipsius animae, quod est actus, et sic terminabimus
   * quod causatur a phantasmate rei existente in organo phantasiae et ab intellectu
   * quod est incorruptibilis et indelebilis, sicut subiectum in quo est
 
+## [De secundo accidente animae: De actibus animae]
+
+### [De cognitionibus sensuum exteriorum et interioris]
+
 /71a/
 
 Secundum membrum istius secundae figurae est actus animae, et subdividitur, quia quidam sunt actus qui sunt cognitiones, alii sunt actus qui vocantur affectiones. Cognitio autem dividitur, quia quaedam est sensus exterioris, quaedam vero sensus interioris, quaedam vero est cognitio intellectiva seu intellectus.
@@ -1689,6 +1709,8 @@ Sed obiectum gustus est qualitas communis ad saporem et speciem saporis. Sed cir
 Alia est cognitio sensus interioris seu phantasiae, et ista cognitio vocatur a doctoribus imaginatio, potentia cognitiva sensitiva interior, phantasiatio; et iste actus phantasiae se extendit ad obiectum materiale et extensum, /72a/ et phantasia est talis naturae quod semper apprehendit rem cum tali quantitate, in tali loco et cum tali figura. Ex quo sequitur corollarium quod multi philosophi insequentes sensum negant multa propter phantasiam sic apprehendentem, sicut faciunt nominales.
 
 Advertendum quod phantasia potest memorari, et ideo vocatur memoria, ita quod duplex est memoria: quaedam est memoria sensitiva et est ipsa phantasia; alia est intellectiva et est memoria intellectus. Et quia omnes actus cognoscendi, tam complexe quam incomplexe, excepto cognoscere universaliter, possunt convenire phantasiae, ideo de intellectu tractabimus omnem modum operandi ipsius phantasiae, quia omnia sibi conveniunt praeter cognoscere sive intelligere universaliter.
+
+### [De intellectione: notitia intuitiva et abstractiva]
 
 Alia est operatio intellectus, et illa vocatur intellectio. Unde cognitio in communi sic definitur:
 
@@ -1787,6 +1809,8 @@ Contra: illae duae notitiae repugnant; ergo non possunt haberi de eadem re simul
 Contra: experior quod, quando habeo notitiam intuitivam huius albedinis, quod non possum habere notitiam abstractivam. Dico quod deceptio provenit ex parte mei, et hoc est propter intensiorem notitiam intuitivam, et ideo videtur mihi quod non possum habere notitiam abstractivam quando habeo intuitivam bene intensam.
 
 Tertio arguitur sic: si notitia intuitiva et abstractiva possunt haberi de eodem simul et semel, sequeretur quod numquam possem habere notitiam intuitivam quin habeam notitiam abstractivam. Patet, quia numquam habeo notitiam intuitivam quin etiam habeam causas naturales producentes notitiam abstractivam, puta speciem intelligibilem et /77a/ intellectum; ergo. Ad hoc argumentum videbitur solutio in quadam quaestione in qua quaeritur quod, cum ita sit quod habemus multas species in intellectu, unde est quod una magis movet nos ad recordandum de una re quam de alia.
+
+### [Ulteriores divisiones notitiarum]
 
 Secunda divisio notitiarum incomplexarum: quaedam est notitia singularis, alia est notitia communis. Unde notitia singularis est quae praecise unam rem repraesentat, per quam cognoscitur una res singularis, ut notitia qua cognosco hanc albedinem est notitia singularis. Contra: non tantum repraesentat unam albedinem, sed etiam alias sibi similes; igitur. Nego.
 
@@ -1896,6 +1920,8 @@ Item, notitiarum complexarum quaedam est complexa complexione distanti, alia est
 
 Contra: omnis notitia causatur ab obiecto vel a specie; ergo. Verum est quod omnis notitia causatur ab obiecto vel a specie, mediate vel immediate.
 
+### [Quaestiones de actibus cognoscendi, memoria et iudiciis]
+
 Finaliter, pro ista materia de actibus animae quaeruntur aliquae quaestiones. Prima: utrum una notitia possit fieri ex alia. Ad hoc respondetur generaliter distinguendo quod una notitia potest fieri ex alia quattuor modis. Primo, causaliter, id est quod una causetur ab alia. Et tunc quaero utrum una notitia possit causari ex alia se habente in ratione obiecti. Distinguo: aut loqueris de notitia simplici in repraesentando, et sic dico quod non; aut de notitia complexa in repraesentando, sive sit apprehensiva sive iudicativa, et sic dico quod sic.
 
 Secundo modo una notitia fit ex alia occasionaliter, id est quod una notitia sit occasio habendi aliam notitiam, et sic dico quod sic. Et hoc intelligit Aristoteles in primo *Posteriorum*, qui concedit quod notitia intellectiva fit ex notitia sensitiva, id est causatur occasionaliter; tamen non valet haec consequentia: "Est causa occasionis; ergo est causa", quia est fallacia secundum quid ad simpliciter.
@@ -1986,6 +2012,8 @@ Si dicis: "Dico quod imperat cognitionem distinctam et habet cognitionem confusa
 
 Ad istud argumentum potest dici quod, sicut dicunt doctores, quod non est dabilis ratio quare ignis prius causet unum gradum caloris quam alium, nisi quia ignis determinatur a Deo ad producendum unum antequam alium, sic etiam dicendum est de speciebus: quod, licet aliquando voluntas imperet intellectui intelligere unam rem mediante alia, tamen deveniendum est ad aliquam speciem quae movebit intellectum, de qua non est danda causa nisi quia Deus sic ordinavit.
 
+### [De affectionibus animae]
+
 Sequitur de passionibus ipsius animae. Nunc videndum est de affectionibus ipsius animae. Et dico quod affectionis tres sunt proprietates, quarum prima est: affectio est actus ipsius appetitus correspondentis potentiae cognitivae.
 
 Secunda proprietas: affectiones non sunt cognitiones, quod est contra Adam Goddam, qui dicit contrarium, sed bene praesupponuntur /90b/ cognitiones: ut volitio est una affectio, dico quod volitio non est cognitio, sed praesupponit cognitionem.
@@ -2072,7 +2100,7 @@ Notandum est similiter quod /95b/ omnis passio reducitur ad aliquas istarum, vid
 
 Et pro maiori declaratione quaero utrum anima Christi apprehendens suam passionem tristabatur. Pro solutione: conditionatum sufficit ad causandum tristitiam; et quia anima Christi noluisset mori si Deo placuisset, ideo tristabatur. Et dico ulterius quod in ipsa erat una passio quae vocabatur timor. Unde dico quod ex apprehensione mali futuri alicuius et nolitione illius potest causari una passio quae vocatur tristitia; et si apprehendatur cum fiducia non repellendi, causatur timor. Unde ex nolitione intensa alicuius quod accidit vel accidet potest causari tristitia.
 
-## FINIS PRINCIPIORUM DE ANIMA
+**FINIS PRINCIPIORUM DE ANIMA**
 
 Laus Deo.
 
@@ -2100,12 +2128,14 @@ Format: edited reading ] siglum original reading (context)
   a ] om. (Volo quod [a] valeat). The original lacks the bracketed word.
 
 ## Log
+Page 3b: [margin] ] treatise begins acephalously; a later Colombina hand added "+ Est de Ente Naturali" (and in pencil "Tract. de Pasionibus animae") in the top margin
 Page 3b: intrinsece ] emend. m̄trin̄cisse
 Page 3b: extrinsece ] emend. extrincisse
 Page 3b: circa idem ] emend. cu//caid8
 Page 5a: conveniunt quatuor ] del. conveniunt sibi quatuor
 Page 7a: formam quam ] del. formam rem quam
 Page 9a: habet ] emend. hēg
+Page 24b: est ] om. (Unde casus [est] causa per accidens)
 Page 34b: remanebat ] conj. remebat
 Page 35b: retinis ] conj. reutis
 Page 37a: se ] del. se videre
@@ -2142,7 +2172,7 @@ Page 56a: parietis ] conj. paxietis (capio illam speciem parietis)
 Page 56b: proprietates ] conj. ponetes (tot quot sunt proprietates quae videntur)
 Page 56b: ut si aliquod visibile ] del. ut si aliquod visibile ut si aliquod visibile (Ut si aliquod visibile producat suas species)
 Page 56b: truncus ] conj. turcong (ut si ponatur truncus in aqua)
-Page 57a: si praecise fuisset in uno ] conj. se precise fuisse umi (videretur si praecise fuisset in uno medio)
+Page 57a: si praecise fuisset in uno medio ] emend. se precise fuisse uni medm̄ʒ (videretur si praecise fuisset in uno medio)
 Page 57a: turonus ] sic (et supponatur turonus infra); i.e. a coin of Tours ("tournois")
 Page 57a: rationem ] conj. roēʒ (et hoc propter rationem specierum)
 Page 57a: ducere ] conj. dncore (non potest ducere in notitiam)

@@ -2052,7 +2052,17 @@ Ad videndum igitur quomodo causantur passiones, descendendum est ad inferiora. U
 
 Unde dubitatio non est aliquis actus, quia nec dicitur immutare potentiam, sed est passio quae causatur ex apprehensione rationum aeque apparentium ad utramque partem contradictionis, vel saltem causatur ex apprehensione propositionis pro qua non habemus rationes ad utramque partem. Ex quo sequitur quod duplex est dubitatio in intellectu: uno modo, si intellectus apprehendat rationes aeque fortes; alio modo potest causari ex apprehensione propositionis pro qua intellectus non habet rationem, scilicet istae: utrum "Papa sedet" et "Astra sunt paria". Et ex hoc potest trahi argumentum: ut, si ponatur alicui "Rex sedet", si dicatur quod assentit, iam non dubitat; sequitur quod dubitatio non est assensus.
 
-Alia est passio quae vocatur formido, et est nata causari ex assensu alicuius propositionis cum apprehensione rationum apparentium ad oppositum: ut totum distinguitur realiter a suis partibus, similiter in homine est forma corporeitatis; /94a/
+Alia est passio quae vocatur formido, et est nata causari ex assensu alicuius propositionis cum apprehensione rationum apparentium ad oppositum: ut totum distinguitur realiter a suis partibus, similiter in homine est forma corporeitatis; /94a/ assentio huic propositioni propter unam rationem valde fortem, et est alia ratio ad oppositum, et sic est formido.
+
+Et huic passioni opponitur alia passio, quae est securitas seu firmitas. Unde firmitas est una passio quae causatur ex assensu alicuius propositionis non apprehendendo rationem ad oppositam partem. Unde dico quod firmitas nata est causari ex solo assensu propositionis, si non adveniat aliquid impediens. Ex quo infertur quod firmitas non est assensus firmus. Et sic sunt tres passiones in intellectu, videlicet dubitatio, formido, securitas seu firmitas.
+
+Aut est passio potentiae sensitivae, et sic distinguo, quia vel est phantasiae aut potentiae sensitivae exterioris. Si phantasiae vel potentiae interioris, posito quod habeat iudicia, dico quod possunt inveniri istae tres passiones sicut in intellectu, scilicet dubitatio, formido et securitas. Aut tu quaeris de potentia cognitiva sensus exterioris, et sic nulla est.
+
+Aut tu quaeris passionem potentiae sensitivae appetitivae, et sic distinguo: vel est passio potentiae appetitivae exterioris, puta appetitivae visivae, et caetera, et tunc dico quod causatur in illis potentiis duplex passio: una est quae vocatur delectatio, alia est quae vocatur dolor. Unde ex apprehensione obiecti convenientis et ex eius prosecutione causatur delectatio; sed ex apprehensione obiecti disconvenientis causatur naturaliter una passio /94b/ quae vocatur dolor.
+
+Aut est passio potentiae appetitivae concupiscibilis sensitivae, et sic diversificantur passiones in potentia appetitiva concupiscibili secundum quod diversimode apprehenditur obiectum. Unde obiectum potentiae concupiscibilis est bonum commodi, id est bonum utile. Et tunc distinguo: quia aut potentia concupiscibilis appetit bonum commodi absolute, nec ut habitum nec ut aliquid aliud, et tunc in ipsa potest causari una passio quae potest vocari libido seu concupiscentia, seu, ut aliqui dicunt, amor. Unde isti termini 'libido', 'concupiscentia', 'amor' aequivoce accipiuntur in doctrina doctorum, quia aliquando capiuntur pro illis actibus, aliquando pro passionibus consequentibus illos actus. Vel potentia concupiscibilis appetit bonum commodi habendi, et sic causatur in ipsa una passio quae vocatur spes seu desiderium. Unde isti termini 'spes' et 'desiderium' aliquando vocantur actus, aliquando passiones. Vel potentia concupiscibilis appetit bonum commodi et habitum iam, et sic dico quod causatur una passio in illa quae vocatur delectatio.
+
+Adverte etiam quod potentia concupiscibilis quoad actum refugiendi habet pro obiecto malum incommodi, tripliciter respectu illius, videlicet: aut respicit illud absolute, et sic causatur una passio opposita libidini seu amori, quam possumus vocare odium seu abominationem. Unde odium quandoque capitur pro actu, quandoque passive. Vel refugit malum incommodi ut habendum, et sic causatur una passio quae vocatur desperatio. /95a/
 
 <!--
 ## Apparatus Criticus Reference
@@ -2272,5 +2282,8 @@ Page 93a: volitionis ] emend. cognitionis (videlicet quod cognitio est causa par
 Page 93b: non ] emend. notitiae (Unde dubitatio non est aliquis actus); cf. 93a: "passio non est actus alicuius potentiae"
 Page 93b: quia ] emend. qui (quia nec dicitur immutare potentiam); cf. 93a: "passiones non immutant vitaliter. Cuius ratio est quia solus actus potentiae cognitivae vel appetitivae dicitur immutare vitaliter"
 Page 93b: causari ] emend. care (et est nata causari ex assensu alicuius propositionis); Pardo wrote 'care' ('causare') for passive 'causari', cf. 93b above: "potest causari ex apprehensione propositionis" and 94a: "quod firmitas nata est causari ex solo assensu propositionis"
+Page 94b: Aut ] emend. ut (Aut est passio potentiae appetitivae concupiscibilis sensitivae); answers 94a: "et sic distinguo: vel est passio potentiae appetitivae exterioris", cf. 94a: "et sic distinguo, quia vel est phantasiae aut potentiae sensitivae exterioris"
+Page 94b: illis actibus ] del. illis duobus actibus (aliquando capiuntur pro illis actibus); 'duobus' struck in the manuscript
+Page 94b: libidini ] emend. albedini (et sic causatur una passio opposita libidini seu amori); cf. 94b above: "quae potest vocari libido seu concupiscentia, seu, ut aliqui dicunt, amor"
 
 -->

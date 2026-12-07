@@ -2032,7 +2032,27 @@ Quarta proprietas est: actus nolendi et volendi praesupponunt cognitionem praevi
 
 > Voluntas potest componere ubi intellectus numquam composuit.
 
-Ut ad hoc quod voluntas velit hominem currere, non requiritur quod apprehenderit hominem currere, sed sufficit quod intellectus cognoverit hominem currere, ut dicunt doctores quod Lucifer cognoscebat se et aequalitatem et Deum, quantum sufficit /93a/
+Ut ad hoc quod voluntas velit hominem currere, non requiritur quod apprehenderit hominem currere, sed sufficit quod intellectus cognoverit hominem currere, ut dicunt doctores quod Lucifer cognoscebat se et aequalitatem et Deum, quantum sufficit /93a/ ad hoc quod voluisset se aequalem Deo. Et advertendum est quod, ad hoc quod voluntas velit, oportet quod sit cognitio. Ideo est magna difficultas utrum oporteat ut cognitio sit causa partialiter vel notitia, ut Scotus tenet quod nihil aliud a voluntate est causa volitionis sive actus volendi. Sed Occam dicit quod cognitio est causa volitionis partialiter, et ponit talem regulam, videlicet:
+
+> Omne absolutum necessario requisitum necessario est causa illius in aliquo genere causarum.
+
+Sed sic est quod cognitio est quid absolutum necessario requisitum ad volitionem; ergo est causa volitionis. In hoc teneatur quidquid placuerit; tamen illa regula Occam est bene notanda. Et omnes nominales tenent communiter, videlicet quod cognitio est causa partialis volitionis.
+
+## De passionibus
+
+Unde de passionibus in communi ponuntur aliquae proprietates, quarum prima est: passio non est actus alicuius potentiae.
+
+Secunda proprietas: passiones solum inveniuntur in potentiis cognitivis vel in appetitivis. Ex quo sequitur quod in nullo non cognoscente invenitur passio.
+
+Tertia proprietas: passiones non immutant vitaliter. Cuius ratio est quia solus actus potentiae cognitivae vel appetitivae dicitur immutare vitaliter; sed tales passiones non sunt actus; igitur non immutant vitaliter. /93b/
+
+Quarta proprietas: passiones causantur ab actibus potentiarum cognitivarum vel appetitivarum. Ex quo sequitur quod non idem intelligitur per affectiones et passiones.
+
+Ad videndum igitur quomodo causantur passiones, descendendum est ad inferiora. Unde si quis quaerat qualiter causantur passiones, distinguo: aut illa passio est potentiae cognitivae aut appetitivae. Si sit illa passio potentiae cognitivae, hoc dupliciter: aut cognitivae intellectivae, et sic invenitur duplex passio: quaedam vocatur dubitatio, quaedam formido.
+
+Unde dubitatio non est aliquis actus, quia nec dicitur immutare potentiam, sed est passio quae causatur ex apprehensione rationum aeque apparentium ad utramque partem contradictionis, vel saltem causatur ex apprehensione propositionis pro qua non habemus rationes ad utramque partem. Ex quo sequitur quod duplex est dubitatio in intellectu: uno modo, si intellectus apprehendat rationes aeque fortes; alio modo potest causari ex apprehensione propositionis pro qua intellectus non habet rationem, scilicet istae: utrum "Papa sedet" et "Astra sunt paria". Et ex hoc potest trahi argumentum: ut, si ponatur alicui "Rex sedet", si dicatur quod assentit, iam non dubitat; sequitur quod dubitatio non est assensus.
+
+Alia est passio quae vocatur formido, et est nata causari ex assensu alicuius propositionis cum apprehensione rationum apparentium ad oppositum: ut totum distinguitur realiter a suis partibus, similiter in homine est forma corporeitatis; /94a/
 
 <!--
 ## Apparatus Criticus Reference
@@ -2248,5 +2268,9 @@ Page 92a: nolendi vel volendi ] leg. nollendi vel vollendi (continetur sub /92a/
 Page 92a: in ordine ad aliud ] sic (volitio incomplexa, est quando volo aliquid in ordine ad aliud); context expects 'non in ordine ad aliud', cf. 92a above: "ut si volo aliquid in ordine ad aliud, est volitio complexa"
 Page 92b: volendi et nolendi ] emend. uollendi et nollendo (actus volendi et nolendi non causantur); Pardo wrote '-o' for '-i' in 'nollendo', cf. 92b below: "actus nolendi et volendi praesupponunt"
 Page 92b: hominem currere ] sic (sed sufficit quod intellectus cognoverit hominem currere); context expects 'hominem et currere', cf. 47a: "sed sufficit quod intellectus prius cognoverit panem et comedere" and 92b below: "quod Lucifer cognoscebat se et aequalitatem et Deum"
+Page 93a: volitionis ] emend. cognitionis (videlicet quod cognitio est causa partialis volitionis); Pardo repeated 'cognitionis' after 'cognitio', cf. 93a above: "Sed Occam dicit quod cognitio est causa volitionis partialiter"
+Page 93b: non ] emend. notitiae (Unde dubitatio non est aliquis actus); cf. 93a: "passio non est actus alicuius potentiae"
+Page 93b: quia ] emend. qui (quia nec dicitur immutare potentiam); cf. 93a: "passiones non immutant vitaliter. Cuius ratio est quia solus actus potentiae cognitivae vel appetitivae dicitur immutare vitaliter"
+Page 93b: causari ] emend. care (et est nata causari ex assensu alicuius propositionis); Pardo wrote 'care' ('causare') for passive 'causari', cf. 93b above: "potest causari ex apprehensione propositionis" and 94a: "quod firmitas nata est causari ex solo assensu propositionis"
 
 -->

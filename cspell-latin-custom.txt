@@ -468,6 +468,7 @@ cognitivae
 cognitivam
 cognitivarum
 cognitivi
+cognitivis
 cognitivo
 cognitivorum
 cognitivos

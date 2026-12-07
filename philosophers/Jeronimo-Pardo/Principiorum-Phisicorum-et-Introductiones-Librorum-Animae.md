@@ -2064,6 +2064,18 @@ Aut est passio potentiae appetitivae concupiscibilis sensitivae, et sic diversif
 
 Adverte etiam quod potentia concupiscibilis quoad actum refugiendi habet pro obiecto malum incommodi, tripliciter respectu illius, videlicet: aut respicit illud absolute, et sic causatur una passio opposita libidini seu amori, quam possumus vocare odium seu abominationem. Unde odium quandoque capitur pro actu, quandoque passive. Vel refugit malum incommodi ut habendum, et sic causatur una passio quae vocatur desperatio. /95a/
 
+Alia est potentia irascibilis, et illa habet pro obiecto arduum difficile. Et illud arduum aut consideratur ut praeteritum, et tunc causatur unus actus respectu rei, qui actus vocatur velle vindicare, et tunc ex illo actu causatur una passio quae vocatur ira. Aut respicit illud arduum difficile factu, et tunc distinguo: quia vel respicit illud ut bonum, vel ut malum. Si ut bonum: aut bonum habendum, et sic causatur una passio quae vocatur spes; vel respicit illud bonum difficile cum diffidentia illud habendi, et tunc causatur una passio quae vocatur desperatio. Vel respicit illud malum ut arduum, et sic distinguo: quia vel cum fiducia refellendi illud, et sic causatur una passio quae vocatur audacia; vel cum fiducia non refellendi illud, et sic causatur una passio quae vocatur timor.
+
+Aut illa potentia appetitiva est voluntas, et dico tunc quod illa potest considerari dupliciter: vel ut est concupiscibilis, vel ut est irascibilis. Et sic omnia praedicta consimiliter applicanda sunt ad voluntatem sicut dictum est de concupiscibili et irascibili, excepto quod, quando diximus delectationem, hic dicamus gaudium, et quando dicebamus dolorem, hic dicamus tristitiam. Et doctores faciunt differentiam inter delectationem et gaudium, quia delectatio est potentiae sensitivae et gaudium est potentiae intellectivae, et dolor est potentiae sensitivae et tristitia est potentiae intellectivae.
+
+Notandum est similiter quod /95b/ omnis passio reducitur ad aliquas istarum, videlicet vel ad gaudium, vel ad tristitiam, vel ad spem, vel ad timorem.
+
+Et pro maiori declaratione quaero utrum anima Christi apprehendens suam passionem tristabatur. Pro solutione: conditionatum sufficit ad causandum tristitiam; et quia anima Christi noluisset mori si Deo placuisset, ideo tristabatur. Et dico ulterius quod in ipsa erat una passio quae vocabatur timor. Unde dico quod ex apprehensione mali futuri alicuius et nolitione illius potest causari una passio quae vocatur tristitia; et si apprehendatur cum fiducia non repellendi, causatur timor. Unde ex nolitione intensa alicuius quod accidit vel accidet potest causari tristitia.
+
+## FINIS PRINCIPIORUM DE ANIMA
+
+Laus Deo.
+
 <!--
 ## Apparatus Criticus Reference
 * conj.    (coniectura)  : Text is unreadable; this is an educated guess.
@@ -2285,5 +2297,8 @@ Page 93b: causari ] emend. care (et est nata causari ex assensu alicuius proposi
 Page 94b: Aut ] emend. ut (Aut est passio potentiae appetitivae concupiscibilis sensitivae); answers 94a: "et sic distinguo: vel est passio potentiae appetitivae exterioris", cf. 94a: "et sic distinguo, quia vel est phantasiae aut potentiae sensitivae exterioris"
 Page 94b: illis actibus ] del. illis duobus actibus (aliquando capiuntur pro illis actibus); 'duobus' struck in the manuscript
 Page 94b: libidini ] emend. albedini (et sic causatur una passio opposita libidini seu amori); cf. 94b above: "quae potest vocari libido seu concupiscentia, seu, ut aliqui dicunt, amor"
+Page 95a: fiducia ] emend. difidentia (quia vel cum fiducia refellendi illud, et sic causatur una passio quae vocatur audacia); Pardo repeated 'difidentia' from 95a above: "cum diffidentia illud habendi", cf. 95a below: "vel cum fiducia non refellendi illud, et sic causatur una passio quae vocatur timor"
+Page 95b: dico ] emend. ideo (Et dico ulterius quod in ipsa erat una passio quae vocabatur timor); Pardo repeated 'iō' from 'ideo tristabatur' immediately preceding
+Page 95b: accidet ] emend. accidit (alicuius quod accidit vel accidet potest causari tristitia); cf. 95b above: "ex apprehensione mali futuri alicuius et nolitione illius potest causari una passio quae vocatur tristitia"
 
 -->

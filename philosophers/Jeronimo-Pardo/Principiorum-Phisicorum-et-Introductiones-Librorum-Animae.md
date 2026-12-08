@@ -18,6 +18,44 @@ keywords: >-
 
 # [PRINCIPIORUM PHYSICORUM]
 
+## [De qualitatibus primis]
+
+/100b/
+
+Causantur mediantibus istis quattuor. Unde istae quattuor qualitates habent duas proprietates: prima est quod istae quattuor sunt causativae omnium aliarum qualitatum corporalium; secunda, quod nullae qualitates corporales de per se corrumpuntur nisi istae quattuor.
+
+De quibus quattuor qualitatibus quaeritur qualiter se habeant in rebus naturalibus, hoc est quaerere utrum quaelibet res naturalis dicatur, id est determinet sibi aliquam vel aliquas istarum quattuor qualitatum. Distinguo, quia vel illa res naturalis est susceptiva aliquarum qualitatum, vel non. Si non est susceptiva, quemadmodum est caelum, dico quod non, et ponitur talis propositio:
+
+> Licet caelum sit compositum ex materia et forma, tamen non determinat sibi caliditatem et frigiditatem.
+
+Si est susceptiva, distinguo: vel illa substantia est mixtum aut elementum. Si elementum, dico quod determinat sibi aliquas istarum qualitatum, sed diverse, quia ignis determinat sibi caliditatem, siccitatem, et sic de caeteris, ut patet intuenti. Ex quo sequitur quod in nullo elemento existenti in sua naturali dispositione inveniuntur qualitates contrariae; et sic se habent quod ignis determinat sibi caliditatem in summo, et aer humiditatem in summo, et aqua frigiditatem in summo, et terra siccitatem in summo.
+
+Aut illud corpus naturale est mixtum, et sic distinguo, /101a/ quia duplicia sunt mixta: quaedam sunt mixta quae habent partes diversarum rationum, et vocantur mixta heterogenea, quemadmodum sunt omnia animata; et de istis ponitur talis propositio:
+
+> In quolibet mixto animato inveniuntur istae quattuor qualitates primae alterativae secundum diversas partes illius animati.
+
+Ut in homine cor calidum, cerebrum frigidum, et caetera. Unde ponitur talis regula in philosophia:
+
+> Quaelibet forma, id est quaelibet anima, determinat sibi certam proportionem caliditatis et frigiditatis, et caetera, ita quod sub minori non informet nec sub maiori.
+
+Unde sanitas consistit in debita proportione istarum qualitatum primarum.
+
+Aut in aliis mixtis quae non habent partes diversarum rationum, sicut lapis et lignum, de quibus ponitur talis propositio:
+
+> In istis non invenitur mixtio istarum qualitatum.
+
+Et ideo est quod difficile est ostendere caliditatem in lapide. Sed quaeritur quae proportio qualitatum invenitur in istis. Pro solutione est notandum quod mixta ista sic se habent quod conveniunt cum elementis in qualitatibus; secundum diversitatem mixtorum, secundum hoc est convenientia cum aliquo alio et alio elemento. Nam aliquod mixtum convenit cum terra, sicut est lapis, qui convenit cum terra, et per consequens habet duas qualitates, scilicet frigiditatem et siccitatem; et est aliud mixtum quod convenit cum aqua, ut est acetum, quod est frigidum et humidum; et sunt aliqua mixta /101b/ quae conveniunt cum aere, sicut est aliquod lignum, nam sunt aliqua ligna quae propter suam levitatem supernatant aquis, et habent humiditatem et levitatem; et sunt alia mixta quae conveniunt cum igne, ut vapores et fumus, et sic sunt sicca et calida, et caetera.
+
+Contra: lapis est ens naturale, id est unum mixtum; ergo habet quattuor qualitates primas. Consequentia patet, quia mixtum dicitur mixtum propter mixtionem quattuor qualitatum primarum.
+
+Pro solutione est notandum quod, ut dicit Scotus in secundo, aliquid vocatur mixtum quia habet maiorem convenientiam cum aliquo elemento quam elementa inter se: ut maiorem convenientiam habet lapis cum terra quam cum aliquo alio elemento; et hoc est quod communiter dicitur quando dicitur "Homo est de natura terrae", id est habet convenientiam cum terra.
+
+Aliae sunt qualitates primae quae vocantur primae motivae, et sunt duae, scilicet gravitas et levitas. Notandum quod de istis fuit dubium apud philosophos an essent formae substantiales. Tamen dico quod non est verum; immo sunt qualitates quae dicuntur movere et natae sunt movere active seu effective: unde gravitas nata est movere deorsum, levitas vero sursum. Unde ponitur talis propositio:
+
+> Quodlibet mixtum seu elementum habet seu determinat sibi certam gravitatem et levitatem.
+
+Circa hoc advertendum est quod est una propositio Alberti de Saxonia in libris *De caelo*, scilicet quod convenientia mixtorum cum elementis attenditur
+
 ## [De qualitatibus virtualibus]
 
 /3b/
@@ -2104,6 +2142,12 @@ Et pro maiori declaratione quaero utrum anima Christi apprehendens suam passione
 
 Laus Deo.
 
+/96a/
+
+[Esta Registrado 3351]
+
+[/96b/–/100a/ vacant]
+
 <!--
 ## Apparatus Criticus Reference
 * conj.    (coniectura)  : Text is unreadable; this is an educated guess.
@@ -2128,6 +2172,28 @@ Format: edited reading ] siglum original reading (context)
   a ] om. (Volo quod [a] valeat). The original lacks the bracketed word.
 
 ## Log
+Page 100b: [codex] ] fols. 98r–100v (/100b/–/103a/) are three leaves from the opening section of Principiorum Physicorum misbound at the end of the codex after eight blank pages (/96b/–/100a/); /100b/ begins acephalously mid-sentence, and the end of /103a/ joins directly onto /3b/
+Page 100b: qualitates ] leg. calitates (Unde istae quattuor qualitates habent duas proprietates); Pardo regularly writes 'calitates' alongside 'qualitates' on 100b–101b
+Page 100b: nullae ] del. nullas (secunda, quod nullae qualitates corporales de per se corrumpuntur); '-as' struck and corrected to '-e' in the manuscript
+Page 100b: qualitatibus ] leg. calitatibus (De quibus quattuor qualitatibus quaeritur)
+Page 100b: dicatur ] sic (utrum quaelibet res naturalis dicatur, id est determinet sibi aliquam); passive construction recast in-line via 'id est determinet sibi'
+Page 100b: caliditatem ] emend. calitatem (tamen non determinat sibi caliditatem et frigiditatem); Pardo first wrote 'qualitatē', then added 'ca' above 'qu' to correct it toward 'caliditatem' (omitting '-di-')
+Page 100b: diverse ] emend. diuerssi (aliquas istarum qualitatum, sed diverse, quia ignis)
+Page 100b: siccitatem ] leg. sicitatem (ignis determinat sibi caliditatem, siccitatem)
+Page 100b: qualitates ] leg. calitates (inveniuntur qualitates contrariae)
+Page 100b: sibi caliditatem ] del. sibi ſ caliditatem (ignis determinat sibi caliditatem in summo); initial 'ſ' struck before 'caliditatem' in the manuscript
+Page 101a: heterogenea ] leg. ethegenia (et vocantur mixta heterogenea)
+Page 101a: qualitates ] leg. calitates (inveniuntur istae quattuor qualitates primae alterativae)
+Page 101a: difficile ] leg. dificile (Et ideo est quod difficile est ostendere)
+Page 101a: qualitatum ] leg. calitatum (quae proportio qualitatum invenitur in istis)
+Page 101a: secundum ] emend. sed (conveniunt cum elementis in qualitatibus; secundum diversitatem mixtorum, secundum hoc est convenientia)
+Page 101a: sicut est lapis, qui convenit cum terra ] sic (aliquod mixtum convenit cum terra, sicut est lapis, qui convenit cum terra, et per consequens); added by Pardo in the left margin with an insertion mark after 'cum terra'
+Page 101a: siccitatem ] leg. sicitatem (scilicet frigiditatem et siccitatem)
+Page 101b: propter ] emend. prepter (aliqua ligna quae propter suam levitatem supernatant aquis)
+Page 101b: qualitates ] leg. calitates (ergo habet quattuor qualitates primas)
+Page 101b: qualitatum ] leg. calitatum (propter mixtionem quattuor qualitatum primarum)
+Page 101b: vocatur ] leg. uoccatur (aliquid vocatur mixtum quia habet)
+Page 101b: vocantur ] leg. uoccantur (Aliae sunt qualitates primae quae vocantur primae motivae)
 Page 3b: [margin] ] treatise begins acephalously; a later Colombina hand added "+ Est de Ente Naturali" (and in pencil "Tract. de Pasionibus animae") in the top margin
 Page 3b: intrinsece ] emend. m̄trin̄cisse
 Page 3b: extrinsece ] emend. extrincisse
@@ -2330,5 +2396,7 @@ Page 94b: libidini ] emend. albedini (et sic causatur una passio opposita libidi
 Page 95a: fiducia ] emend. difidentia (quia vel cum fiducia refellendi illud, et sic causatur una passio quae vocatur audacia); Pardo repeated 'difidentia' from 95a above: "cum diffidentia illud habendi", cf. 95a below: "vel cum fiducia non refellendi illud, et sic causatur una passio quae vocatur timor"
 Page 95b: dico ] emend. ideo (Et dico ulterius quod in ipsa erat una passio quae vocabatur timor); Pardo repeated 'iō' from 'ideo tristabatur' immediately preceding
 Page 95b: accidet ] emend. accidit (alicuius quod accidit vel accidet potest causari tristitia); cf. 95b above: "ex apprehensione mali futuri alicuius et nolitione illius potest causari una passio quae vocatur tristitia"
+Page 96a: [Esta Registrado 3351] ] Colombina registration mark added by Hernando Colón in a rectangular frame at the foot of fol. 93v (the upper half of 96a shows only mirror-image ink bleed-through from 95b)
+Page 96b–100a: [/96b/–/100a/ vacant] ] fols. 94r–97v (eight pages) are blank; the following three leaves, fols. 98r–100v (/100b/–/103a/), belong before /3b/ in Principiorum Physicorum
 
 -->

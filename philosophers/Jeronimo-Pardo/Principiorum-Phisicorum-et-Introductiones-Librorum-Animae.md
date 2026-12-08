@@ -54,13 +54,33 @@ Aliae sunt qualitates primae quae vocantur primae motivae, et sunt duae, scilice
 
 > Quodlibet mixtum seu elementum habet seu determinat sibi certam gravitatem et levitatem.
 
-Circa hoc advertendum est quod est una propositio Alberti de Saxonia in libris *De caelo*, scilicet quod convenientia mixtorum cum elementis attenditur
+Circa hoc advertendum est quod est una propositio Alberti de Saxonia in libris *De caelo*, scilicet quod convenientia mixtorum cum elementis attenditur /102a/ potius penes qualitates primas motivas quam penes qualitates primas alterativas.
+
+Pro cuius declaratione notandum est quod in aliquo mixto dicunt naturaliter loquentes aliquod elementum dominari secundum quod ibi illud mixtum magis convenit cum illo elemento in gravitate et levitate: ut dicimus in aliquo mixto dominari terram, quia habet gravitatem moventem deorsum usque ad terram; et in aliquo alio dominari aquam, quia habet gravitatem similem gravitati aquae. Unde gravitas aquae non est eiusdem rationis cum gravitate terrae; immo eius gravitas nata est movere sursum quousque sit super terram. Et aliud mixtum est in quo dominatur aer, quando illud mixtum habet levitatem taliter ipsum moventem sicut levitas aeris; unde levitas aeris movet sursum, non qualitercumque sursum, sed usque ad ignem. Et aliud est mixtum in quo dominatur ignis, et est quando in ipso est levitas taliter movens ipsum sicut levitas ignis movet ignem, sive nata est movere ignem, usque ad caelum hic et non magis.
+
+## [De qualitatibus secundis]
+
+Aliae sunt qualitates secundae. Unde qualitates secundae dicuntur secundae quia causantur actione qualitatum primarum. Pro cuius declaratione notandum quod duplices sunt qualitates secundae: quaedam sunt quae causantur ex actione qualitatum primarum contrariarum ad invicem, puta calidi in frigidum, humidi in siccum; volo dicere quod quaedam sunt qualitates /102b/ quae causantur ex actione contrariarum qualitatum in se invicem. Unde ponitur talis regula de mente Aristotelis:
+
+> Omnes colores et omnes olores et odores et omnes sapores et omnes qualitates sensibiles, excepto sono, causantur per actionem calidi in frigidum vel econtra, humidi in siccum vel econtra.
+
+Et hoc docet Aristoteles in *Parvis physicalibus*. Ex quo sequitur quod illa diversitas coloris quae est in avibus vel in aliis rebus est propter diversam mixtionem quattuor qualitatum primarum. De sono dico quod causatur per motum localem.
+
+Aliae sunt qualitates secundae quae non causantur propter contrarietatem sive ex actione contrariorum, sed naturaliter consequuntur ad illas qualitates primas non contrarias, ut sunt istae duae, scilicet raritas et densitas. Unde raritas consequitur caliditatem et siccitatem, et densitas consequitur siccitatem et frigiditatem.
+
+Notandum quod problema est quae res sit raritas et densitas, hoc est an sint qualitates vel aliquid aliud. De hoc sunt tres opiniones famosae. Una est opinio realium et Thomistarum, qui dicunt quod raritas et densitas sunt quaedam qualitates secundae. Alia et secunda opinio est Buridani et Marsilii et Henrici de Gandavo, qui dicunt quod raritas et densitas sunt quantitates: nam raritas est quantitas maior, et densitas /103a/ est quantitas minor. Tertia est opinio nominalium, quam tenendam reputo, quod raritas est talis ordo ad partes loci, et densitas est unus alius ordo partium ad partes loci.
+
+Et per ista dicta solvitur una quaestio quam quaerunt aliqui, scilicet utrum elementa sint colorata. Respondetur ponendo talem conclusionem:
+
+> Elementa in sua naturali dispositione existentia non sunt colorata, nec sunt sapida, nec odorosa.
+
+Contra: sunt aliquae aquae sapidae; ergo male dicis. Nego consequentiam, quia illae aquae non sunt in sua naturali dispositione; et ratio est huius quia in nullo elemento sunt qualitates contrariae a quibus causantur colores et sapores.
 
 ## [De qualitatibus virtualibus]
 
-/3b/
+Notandum est quod praeter qualitates iam dictas dubium est an sint ponendae aliae qualitates quae vocantur virtualiter vel virtuales. Ad quod dubium moventur philosophi ex una experientia: nam nos videmus quod vinum est frigidum, tamen si ponatur in ore habet caliditatem; et videmus etiam de pipere, quod videtur frigidum, tamen si ponatur in ore habet caliditatem; videlicet arguitur sic: in pipere sunt duo contraria ex natura sua. Patet: in pipere est frigiditas et caliditas; patet, quia calefacit, et non a frigido; igitur a calido.
 
-Caliditates intrinsece minime habent, tamen producunt caliditatem extrinsece, et dicunt quod non est inconveniens hoc, nam clarum est quod sol qui calefacit non est calidus. Sed isti non satisfaciunt, quia sol qui calefacit non est frigidus, sicut vinum et piper, quae sunt frigida et calefaciunt.
+Pro solutione notandum est quod dubium est apud philosophos a quo producantur illi effectus. Dico quod sunt duo modi probabiles: quidam dicunt quod huiusmodi corpora nullam /3b/ caliditatem intrinsece habent, tamen producunt caliditatem extrinsece, et dicunt quod non est inconveniens hoc, nam clarum est quod sol qui calefacit non est calidus. Sed isti non satisfaciunt, quia sol qui calefacit non est frigidus, sicut vinum et piper, quae sunt frigida et calefaciunt.
 
 Alii sunt dicentes quod ponendae sunt aliquae caliditates quae dicuntur virtuales, quae sunt alterius speciei ab istis qualitatibus, ut piper habet caliditatem et frigiditatem, sed illa frigiditas per illae qualitates non sunt eiusdem speciei cum aliis qualitatibus. Et ratio est nam caliditas non potest agere nisi in certum subiectum. Sed aliqua caliditas potest agere in quodcumque subiectum, et per hoc solvitur tale argumentum: caliditas piperis et frigiditas contrariantur; ergo non sunt in pipere. 
 
@@ -2194,7 +2214,23 @@ Page 101b: qualitates ] leg. calitates (ergo habet quattuor qualitates primas)
 Page 101b: qualitatum ] leg. calitatum (propter mixtionem quattuor qualitatum primarum)
 Page 101b: vocatur ] leg. uoccatur (aliquid vocatur mixtum quia habet)
 Page 101b: vocantur ] leg. uoccantur (Aliae sunt qualitates primae quae vocantur primae motivae)
-Page 3b: [margin] ] treatise begins acephalously; a later Colombina hand added "+ Est de Ente Naturali" (and in pencil "Tract. de Pasionibus animae") in the top margin
+Page 102a: moventem ] emend. mauentem (levitatem taliter ipsum moventem sicut levitas aeris); cf. 102a below: "in ipso est levitas taliter movens ipsum sicut levitas ignis"
+Page 102a: hic ] sic (usque ad caelum hic et non magis)
+Page 102a: siccum ] leg. sicum (puta calidi in frigidum, humidi in siccum)
+Page 102b: olores ] sic (Omnes colores et omnes olores et odores); either medieval 'olor' ('odor') or an uncancelled slip after 'colores' repaired in-line by 'et odores'
+Page 102b: siccum ] leg. sicum (humidi in siccum vel econtra)
+Page 102b: Et hoc docet ] del. et hoc docet et hoc docet (Et hoc docet Aristoteles in *Parvis physicalibus*); repeated across the line break
+Page 102b: siccitatem ] leg. sicitatem (Unde raritas consequitur caliditatem et siccitatem)
+Page 102b: siccitatem ] leg. sicitatem (et densitas consequitur siccitatem et frigiditatem)
+Page 102b: problema ] leg. problegma (Notandum quod problema est quae res sit raritas et densitas)
+Page 102b: Thomistarum ] leg. Tomistarum (Una est opinio realium et Thomistarum)
+Page 102b: Marsilii ] leg. Marssilii (opinio est Buridani et Marsilii et Henrici de Gandavo)
+Page 102b: Henrici ] leg. Enrrici (opinio est Buridani et Marsilii et Henrici de Gandavo)
+Page 102b: raritas ] del. quan raritas (nam raritas est quantitas maior); false start 'quan' struck before 'raritas' in the manuscript
+Page 103a: praeter ] emend. prepter (Notandum est quod praeter qualitates iam dictas)
+Page 103a: vocantur ] leg. uoccantur (ponendae aliae qualitates quae vocantur virtualiter vel virtuales)
+Page 103a: virtualiter ] sic (quae vocantur virtualiter vel virtuales)
+Page 3b: [margin] ] physically begins acephalously in the bound codex (continuing /103a/ from the misbound gathering at the end); a later Colombina hand added "+ Est de Ente Naturali" (and in pencil "Tract. de Pasionibus animae") in the top margin
 Page 3b: intrinsece ] emend. m̄trin̄cisse
 Page 3b: extrinsece ] emend. extrincisse
 Page 3b: circa idem ] emend. cu//caid8

@@ -1196,6 +1196,7 @@ Hangest
 hastiludent
 hemisphaerialiter
 hemisphaerice
+Henrici
 Henrico
 Henricum
 Henricus
@@ -1854,6 +1855,7 @@ oditam
 oditi
 oditum
 oditur
+odorosa
 offensiva
 officiantes
 officiatorum

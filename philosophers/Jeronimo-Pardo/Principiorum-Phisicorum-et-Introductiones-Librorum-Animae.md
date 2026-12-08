@@ -24,11 +24,11 @@ keywords: >-
 
 Causantur mediantibus istis quattuor. Unde istae quattuor qualitates habent duas proprietates: prima est quod istae quattuor sunt causativae omnium aliarum qualitatum corporalium; secunda, quod nullae qualitates corporales de per se corrumpuntur nisi istae quattuor.
 
-De quibus quattuor qualitatibus quaeritur qualiter se habeant in rebus naturalibus, hoc est quaerere utrum quaelibet res naturalis dicatur, id est determinet sibi aliquam vel aliquas istarum quattuor qualitatum. Distinguo, quia vel illa res naturalis est susceptiva aliquarum qualitatum, vel non. Si non est susceptiva, quemadmodum est caelum, dico quod non, et ponitur talis propositio:
+De quibus quattuor qualitatibus quaeritur qualiter se habeant in rebus naturalibus, hoc est quaerere utrum quaelibet res naturalis dicatur vel determinet sibi aliquam vel aliquas istarum quattuor qualitatum. Distinguo, quia vel illa res naturalis est susceptiva aliquarum qualitatum, vel non. Si non est susceptiva, quemadmodum est caelum, dico quod non, et ponitur talis propositio:
 
 > Licet caelum sit compositum ex materia et forma, tamen non determinat sibi caliditatem et frigiditatem.
 
-Si est susceptiva, distinguo: vel illa substantia est mixtum aut elementum. Si elementum, dico quod determinat sibi aliquas istarum qualitatum, sed diversimode, quia ignis determinat sibi caliditatem, siccitatem, et sic de caeteris, ut patet intuenti. Ex quo sequitur quod in nullo elemento existenti in sua naturali dispositione inveniuntur qualitates contrariae; et sic se habent quod ignis determinat sibi caliditatem in summo, et aer humiditatem in summo, et aqua frigiditatem in summo, et terra siccitatem in summo.
+Si est susceptiva, distinguo: vel illa substantia est mixtum aut elementum. Si elementum, dico quod determinat sibi aliquas istarum qualitatum, sed diversimode, quia ignis determinat sibi caliditatem, siccitatem, et sic de caeteris, ut patet practicanti. Ex quo sequitur quod in nullo elemento existenti in sua naturali dispositione inveniuntur qualitates contrariae; et sic se habent quod ignis determinat sibi caliditatem in summo, et aer humiditatem in summo, et aqua frigiditatem in summo, et terra siccitatem in summo.
 
 Aut illud corpus naturale est mixtum, et sic distinguo, /101a/ quia duplicia sunt mixta: quaedam sunt mixta quae habent partes diversarum rationum, et vocantur mixta heterogenea, quemadmodum sunt omnia animata; et de istis ponitur talis propositio:
 
@@ -44,7 +44,7 @@ Aut in aliis mixtis quae non habent partes diversarum rationum, sicut lapis et l
 
 > In istis non invenitur mixtio istarum qualitatum.
 
-Et ideo est quod difficile est ostendere caliditatem in lapide. Sed quaeritur quae proportio qualitatum invenitur in istis. Pro solutione est notandum quod mixta ista sic se habent quod conveniunt cum elementis in qualitatibus; secundum diversitatem mixtorum, secundum hoc est convenientia cum aliquo alio et alio elemento. Nam aliquod mixtum convenit cum terra, sicut est lapis, qui convenit cum terra, et per consequens habet duas qualitates, scilicet frigiditatem et siccitatem; et est aliud mixtum quod convenit cum aqua, ut est acetum, quod est frigidum et humidum; et sunt aliqua mixta /101b/ quae conveniunt cum aere, sicut est aliquod lignum, nam sunt aliqua ligna quae propter suam levitatem supernatant aquis, et habent humiditatem et levitatem; et sunt alia mixta quae conveniunt cum igne, ut vapores et fumus, et sic sunt sicca et calida, et caetera.
+Et ideo est quod difficile est ostendere caliditatem in lapide. Sed quaeritur quae proportio qualitatum invenitur in istis. Pro solutione est notandum quod mixta ista sic se habent quod conveniunt cum elementis in qualitatibus; secundum diversitatem mixtorum, secundum hoc est convenientia cum alio et alio elemento. Nam aliquod mixtum convenit cum terra, sicut est lapis, qui convenit cum terra, et per consequens habet duas qualitates, scilicet frigiditatem et siccitatem; et est aliud mixtum quod convenit cum aqua, ut est acetum, quod est frigidum et humidum; et sunt aliqua mixta /101b/ quae conveniunt cum aere, sicut est aliquod lignum, nam sunt aliqua ligna quae propter suam levitatem supernatant aquis, et habent humiditatem et levitatem; et sunt alia mixta quae conveniunt cum igne, ut vapores et fumus, et sic sunt sicca et calida, et caetera.
 
 Contra: lapis est ens naturale, id est unum mixtum; ergo habet quattuor qualitates primas. Consequentia patet, quia mixtum dicitur mixtum propter mixtionem quattuor qualitatum primarum.
 
@@ -2196,40 +2196,23 @@ Page 100b: [codex] ] fols. 98r–100v (/100b/–/103a/) are three leaves from th
 Page 100b: qualitates ] leg. calitates (Unde istae quattuor qualitates habent duas proprietates); Pardo regularly writes 'calitates' alongside 'qualitates' on 100b–101b
 Page 100b: nullae ] del. nullas (secunda, quod nullae qualitates corporales de per se corrumpuntur); '-as' struck and corrected to '-e' in the manuscript
 Page 100b: qualitatibus ] leg. calitatibus (De quibus quattuor qualitatibus quaeritur)
-Page 100b: dicatur ] sic (utrum quaelibet res naturalis dicatur, id est determinet sibi aliquam); passive construction recast in-line via 'id est determinet sibi'
 Page 100b: caliditatem ] emend. calitatem (tamen non determinat sibi caliditatem et frigiditatem); Pardo first wrote 'qualitatē', then added 'ca' above 'qu' to correct it toward 'caliditatem' (omitting '-di-')
-Page 100b: siccitatem ] emend. sicatatem (ignis determinat sibi caliditatem, siccitatem)
+Page 100b: practicanti ] emend. prancanti (et sic de caeteris, ut patet practicanti); split 'p̃n- | cāti' across the line break
 Page 100b: qualitates ] leg. calitates (inveniuntur qualitates contrariae)
-Page 100b: sibi caliditatem ] del. sibi ſ caliditatem (ignis determinat sibi caliditatem in summo); initial 'ſ' struck before 'caliditatem' in the manuscript
-Page 100b: siccitatem ] emend. siccatatem (et terra siccitatem in summo)
-Page 101a: heterogenea ] leg. ethegenea (et vocantur mixta heterogenea)
 Page 101a: qualitates ] leg. calitates (inveniuntur istae quattuor qualitates primae alterativae)
-Page 101a: difficile ] leg. dificile (Et ideo est quod difficile est ostendere)
 Page 101a: qualitatum ] leg. calitatum (quae proportio qualitatum invenitur in istis)
 Page 101a: secundum ] emend. sed (conveniunt cum elementis in qualitatibus; secundum diversitatem mixtorum, secundum hoc est convenientia)
+Page 101a: cum alio ] del. cum aliquo alio (secundum hoc est convenientia cum alio et alio elemento); 'aliquo' struck in the manuscript
 Page 101a: sicut est lapis, qui convenit cum terra ] sic (aliquod mixtum convenit cum terra, sicut est lapis, qui convenit cum terra, et per consequens); added by Pardo in the left margin with an insertion mark after 'cum terra'
-Page 101a: siccitatem ] leg. sicitatem (scilicet frigiditatem et siccitatem)
 Page 101b: propter ] emend. prepter (aliqua ligna quae propter suam levitatem supernatant aquis)
 Page 101b: qualitates ] leg. calitates (ergo habet quattuor qualitates primas)
 Page 101b: qualitatum ] leg. calitatum (propter mixtionem quattuor qualitatum primarum)
-Page 101b: vocatur ] leg. uoccatur (aliquid vocatur mixtum quia habet)
-Page 101b: vocantur ] leg. uoccantur (Aliae sunt qualitates primae quae vocantur primae motivae)
-Page 102a: moventem ] emend. mauentem (levitatem taliter ipsum moventem sicut levitas aeris); cf. 102a below: "in ipso est levitas taliter movens ipsum sicut levitas ignis"
-Page 102a: hic ] sic (usque ad caelum hic et non magis)
-Page 102a: siccum ] leg. sicum (puta calidi in frigidum, humidi in siccum)
+Page 102a: moventem ] emend. manenteʒ (levitatem taliter ipsum moventem sicut levitas aeris); cf. 102a below: "in ipso est levitas taliter movens ipsum sicut levitas ignis"
 Page 102b: olores ] sic (Omnes colores et omnes olores et odores); either medieval 'olor' ('odor') or an uncancelled slip after 'colores' repaired in-line by 'et odores'
-Page 102b: siccum ] leg. sicum (humidi in siccum vel econtra)
 Page 102b: Et hoc docet ] del. et hoc docet et hoc docet (Et hoc docet Aristoteles in *Parvis physicalibus*); repeated across the line break
-Page 102b: siccitatem ] leg. sicitatem (Unde raritas consequitur caliditatem et siccitatem)
-Page 102b: siccitatem ] leg. sicitatem (et densitas consequitur siccitatem et frigiditatem)
-Page 102b: problema ] leg. problegma (Notandum quod problema est quae res sit raritas et densitas)
-Page 102b: Thomistarum ] leg. Tomistarum (Una est opinio realium et Thomistarum)
-Page 102b: Marsilii ] leg. Marssilii (opinio est Buridani et Marsilii et Henrici de Gandavo)
-Page 102b: Henrici ] leg. Enrrici (opinio est Buridani et Marsilii et Henrici de Gandavo)
+Page 102b: dicunt ] emend. dicit (Una est opinio realium et Thomistarum, qui dicunt quod raritas); cf. 102b below: "Secunda opinio est Buridani et Marsilii et Henrici de Gandavo, qui dicunt quod raritas"
 Page 102b: raritas ] del. quan raritas (nam raritas est quantitas maior); false start 'quan' struck before 'raritas' in the manuscript
 Page 103a: praeter ] emend. prepter (Notandum est quod praeter qualitates iam dictas)
-Page 103a: vocantur ] leg. uoccantur (ponendae aliae qualitates quae vocantur virtualiter vel virtuales)
-Page 103a: virtualiter ] sic (quae vocantur virtualiter vel virtuales)
 Page 3b: [margin] ] physically begins acephalously in the bound codex (continuing /103a/ from the misbound gathering at the end); a later Colombina hand added "+ Est de Ente Naturali" (and in pencil "Tract. de Pasionibus animae") in the top margin
 Page 3b: intrinsece ] emend. m̄trin̄cisse
 Page 3b: extrinsece ] emend. extrincisse

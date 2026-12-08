@@ -28,7 +28,7 @@ De quibus quattuor qualitatibus quaeritur qualiter se habeant in rebus naturalib
 
 > Licet caelum sit compositum ex materia et forma, tamen non determinat sibi caliditatem et frigiditatem.
 
-Si est susceptiva, distinguo: vel illa substantia est mixtum aut elementum. Si elementum, dico quod determinat sibi aliquas istarum qualitatum, sed diverse, quia ignis determinat sibi caliditatem, siccitatem, et sic de caeteris, ut patet intuenti. Ex quo sequitur quod in nullo elemento existenti in sua naturali dispositione inveniuntur qualitates contrariae; et sic se habent quod ignis determinat sibi caliditatem in summo, et aer humiditatem in summo, et aqua frigiditatem in summo, et terra siccitatem in summo.
+Si est susceptiva, distinguo: vel illa substantia est mixtum aut elementum. Si elementum, dico quod determinat sibi aliquas istarum qualitatum, sed diversimode, quia ignis determinat sibi caliditatem, siccitatem, et sic de caeteris, ut patet intuenti. Ex quo sequitur quod in nullo elemento existenti in sua naturali dispositione inveniuntur qualitates contrariae; et sic se habent quod ignis determinat sibi caliditatem in summo, et aer humiditatem in summo, et aqua frigiditatem in summo, et terra siccitatem in summo.
 
 Aut illud corpus naturale est mixtum, et sic distinguo, /101a/ quia duplicia sunt mixta: quaedam sunt mixta quae habent partes diversarum rationum, et vocantur mixta heterogenea, quemadmodum sunt omnia animata; et de istis ponitur talis propositio:
 
@@ -2198,11 +2198,11 @@ Page 100b: nullae ] del. nullas (secunda, quod nullae qualitates corporales de p
 Page 100b: qualitatibus ] leg. calitatibus (De quibus quattuor qualitatibus quaeritur)
 Page 100b: dicatur ] sic (utrum quaelibet res naturalis dicatur, id est determinet sibi aliquam); passive construction recast in-line via 'id est determinet sibi'
 Page 100b: caliditatem ] emend. calitatem (tamen non determinat sibi caliditatem et frigiditatem); Pardo first wrote 'qualitatē', then added 'ca' above 'qu' to correct it toward 'caliditatem' (omitting '-di-')
-Page 100b: diverse ] emend. diuerssi (aliquas istarum qualitatum, sed diverse, quia ignis)
-Page 100b: siccitatem ] leg. sicitatem (ignis determinat sibi caliditatem, siccitatem)
+Page 100b: siccitatem ] emend. sicatatem (ignis determinat sibi caliditatem, siccitatem)
 Page 100b: qualitates ] leg. calitates (inveniuntur qualitates contrariae)
 Page 100b: sibi caliditatem ] del. sibi ſ caliditatem (ignis determinat sibi caliditatem in summo); initial 'ſ' struck before 'caliditatem' in the manuscript
-Page 101a: heterogenea ] leg. ethegenia (et vocantur mixta heterogenea)
+Page 100b: siccitatem ] emend. siccatatem (et terra siccitatem in summo)
+Page 101a: heterogenea ] leg. ethegenea (et vocantur mixta heterogenea)
 Page 101a: qualitates ] leg. calitates (inveniuntur istae quattuor qualitates primae alterativae)
 Page 101a: difficile ] leg. dificile (Et ideo est quod difficile est ostendere)
 Page 101a: qualitatum ] leg. calitatum (quae proportio qualitatum invenitur in istis)
